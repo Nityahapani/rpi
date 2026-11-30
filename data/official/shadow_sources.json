@@ -1,10 +1,10 @@
 {
- "generated": "2026-11-29",
+ "generated": "2026-11-30",
  "rule": "shadow only: a candidate feeds the index after a recorded switch of primary_source in data/source_plan.csv, once it passes proxy_check.judge against the official item index",
  "candidates": {
   "rajkot_shops": {
-   "last_quote": "2026-11-29",
-   "n_quotes": 956,
+   "last_quote": "2026-11-30",
+   "n_quotes": 996,
    "items": [
     {
      "item_id": "F001",
@@ -205,7 +205,7 @@
      "vs_current_input": {
       "n_overlap": 2,
       "corr_mom": null,
-      "cum_gap_pp": 1.85
+      "cum_gap_pp": 1.89
      },
      "judgeable_from": "2027-04",
      "status": "accruing (1/6 months overlap the official index; judgeable from about 2027-04)"
@@ -239,7 +239,7 @@
      "vs_current_input": {
       "n_overlap": 2,
       "corr_mom": null,
-      "cum_gap_pp": -0.67
+      "cum_gap_pp": -0.83
      },
      "judgeable_from": "2027-04",
      "status": "accruing (1/6 months overlap the official index; judgeable from about 2027-04)"
@@ -273,7 +273,7 @@
      "vs_current_input": {
       "n_overlap": 2,
       "corr_mom": null,
-      "cum_gap_pp": -2.67
+      "cum_gap_pp": -2.87
      },
      "judgeable_from": "2027-04",
      "status": "accruing (1/6 months overlap the official index; judgeable from about 2027-04)"
@@ -341,7 +341,7 @@
      "vs_current_input": {
       "n_overlap": 2,
       "corr_mom": null,
-      "cum_gap_pp": 0.0
+      "cum_gap_pp": -0.09
      },
      "judgeable_from": "2027-04",
      "status": "accruing (1/6 months overlap the official index; judgeable from about 2027-04)"
@@ -425,8 +425,8 @@
    "weight_pct_covered": 0.59
   },
   "hathway_broadband": {
-   "last_quote": "2026-11-29",
-   "n_quotes": 36,
+   "last_quote": "2026-11-30",
+   "n_quotes": 37,
    "items": [
     {
      "item_id": "K003",
@@ -466,8 +466,8 @@
    "weight_pct_covered": 0.12
   },
   "onemg_medicine": {
-   "last_quote": "2026-11-29",
-   "n_quotes": 35,
+   "last_quote": "2026-11-30",
+   "n_quotes": 36,
    "items": [
     {
      "item_id": "M001",
