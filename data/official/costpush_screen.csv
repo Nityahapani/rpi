@@ -1,9 +1,9 @@
 item_id,spec,lam,n_overlap,corr_mom,drift,verdict,corr_3m,level_corr,counted
-D003,pre-registered,0.35,21,0.32,0.082,fail,0.48,0.78,no
-D003,robustness lam=0.15,0.15,21,0.43,0.1,fail,0.58,0.5,no
-D003,robustness lam=0.60,0.6,21,0.25,0.07,fail,0.45,0.84,no
-D003,robustness lam=1.00,1.0,21,0.19,0.059,fail,0.48,0.86,no
-D001,pre-registered,0.35,21,0.2,0.067,fail,0.46,0.48,no
-D001,robustness lam=0.15,0.15,21,0.3,0.083,fail,0.58,-0.11,no
-D001,robustness lam=0.60,0.6,21,0.13,0.056,fail,0.37,0.67,no
-D001,robustness lam=1.00,1.0,21,0.11,0.047,fail,0.37,0.75,no
+D003,pre-registered,0.35,22,0.33,0.085,fail,0.54,0.84,no
+D003,robustness lam=0.15,0.15,22,0.44,0.104,fail,0.64,0.64,no
+D003,robustness lam=0.60,0.6,22,0.25,0.076,fail,0.5,0.88,no
+D003,robustness lam=1.00,1.0,22,0.17,0.075,fail,0.5,0.89,no
+D001,pre-registered,0.35,22,0.26,0.072,fail,0.5,0.61,no
+D001,robustness lam=0.15,0.15,22,0.39,0.088,fail,0.6,0.11,no
+D001,robustness lam=0.60,0.6,22,0.14,0.063,fail,0.42,0.75,no
+D001,robustness lam=1.00,1.0,22,0.08,0.06,fail,0.4,0.81,no
