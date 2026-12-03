@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-03",
  "rule": "shadow only: a candidate feeds the index after a recorded switch of primary_source in data/source_plan.csv, once it passes proxy_check.judge against the official item index",
  "candidates": {
   "rajkot_shops": {
-   "last_quote": "2026-12-01",
-   "n_quotes": 1036,
+   "last_quote": "2026-12-03",
+   "n_quotes": 1076,
    "items": [
     {
      "item_id": "F001",
@@ -205,7 +205,7 @@
      "vs_current_input": {
       "n_overlap": 3,
       "corr_mom": null,
-      "cum_gap_pp": 1.24
+      "cum_gap_pp": 1.16
      },
      "judgeable_from": "2027-04",
      "status": "accruing (1/6 months overlap the official index; judgeable from about 2027-04)"
@@ -273,7 +273,7 @@
      "vs_current_input": {
       "n_overlap": 3,
       "corr_mom": null,
-      "cum_gap_pp": -1.88
+      "cum_gap_pp": -1.98
      },
      "judgeable_from": "2027-04",
      "status": "accruing (1/6 months overlap the official index; judgeable from about 2027-04)"
@@ -425,8 +425,8 @@
    "weight_pct_covered": 0.59
   },
   "hathway_broadband": {
-   "last_quote": "2026-12-01",
-   "n_quotes": 38,
+   "last_quote": "2026-12-03",
+   "n_quotes": 39,
    "items": [
     {
      "item_id": "K003",
@@ -466,8 +466,8 @@
    "weight_pct_covered": 0.12
   },
   "onemg_medicine": {
-   "last_quote": "2026-12-01",
-   "n_quotes": 37,
+   "last_quote": "2026-12-03",
+   "n_quotes": 38,
    "items": [
     {
      "item_id": "M001",
