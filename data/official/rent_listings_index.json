@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "item_id": "R001",
  "stock_rule": "dlog S = dlog M + mean_12(usable dlog N - dlog M)",
- "n_panel_rows": 770,
- "n_listings_used": 722,
+ "n_panel_rows": 771,
+ "n_listings_used": 723,
  "portals": {
-  "magicbricks": 721,
+  "magicbricks": 722,
   "squareyards": 1
  },
  "months": [
@@ -30,8 +30,8 @@
    "qualified": true,
    "usable": false,
    "index": 107.98,
-   "lo90": 93.7,
-   "hi90": 118.94
+   "lo90": 95.03,
+   "hi90": 119.59
   },
   {
    "month": "2026-09",
@@ -41,9 +41,9 @@
    "complete": true,
    "qualified": true,
    "usable": false,
-   "index": 105.8,
-   "lo90": 91.76,
-   "hi90": 115.89
+   "index": 106.19,
+   "lo90": 95.04,
+   "hi90": 116.45
   },
   {
    "month": "2026-10",
@@ -53,9 +53,9 @@
    "complete": true,
    "qualified": true,
    "usable": true,
-   "index": 103.09,
-   "lo90": 89.87,
-   "hi90": 110.94
+   "index": 103.04,
+   "lo90": 91.04,
+   "hi90": 111.68
   },
   {
    "month": "2026-11",
@@ -65,21 +65,21 @@
    "complete": true,
    "qualified": true,
    "usable": true,
-   "index": 104.61,
-   "lo90": 90.29,
-   "hi90": 115.41
+   "index": 104.85,
+   "lo90": 91.74,
+   "hi90": 115.29
   },
   {
    "month": "2026-12",
-   "n": 7,
+   "n": 8,
    "fresh_share": 1.0,
    "survivor": false,
    "complete": false,
    "qualified": false,
    "usable": false,
-   "index": NaN,
-   "lo90": NaN,
-   "hi90": NaN
+   "index": 93.09,
+   "lo90": 80.62,
+   "hi90": 111.04
   }
  ],
  "qualified_consecutive": 5,
@@ -89,20 +89,20 @@
   "2026-11"
  ],
  "hedonic_coefficients": {
-  "const": 9.417,
-  "lsqft_c": 0.468,
+  "const": 9.42,
+  "lsqft_c": 0.462,
   "sqft_missing": -0.024,
   "furnished_page": 0.162,
   "bhk:0": -0.503,
-  "bhk:1": -0.259,
-  "bhk:3": 0.342,
-  "bhk:4": 0.746,
-  "type:house": -0.225,
-  "type:villa": -0.306,
-  "type:builder_floor": -0.093,
-  "type:studio": -0.411,
-  "type:room": -0.123,
-  "portal:squareyards": -0.321
+  "bhk:1": -0.261,
+  "bhk:3": 0.339,
+  "bhk:4": 0.753,
+  "type:house": -0.227,
+  "type:villa": -0.312,
+  "type:builder_floor": -0.094,
+  "type:studio": -0.409,
+  "type:room": -0.124,
+  "portal:squareyards": -0.325
  },
  "asking_rent_revisions": {
   "listings_revised": 6,
@@ -265,15 +265,15 @@
   },
   {
    "month": "2026-11",
-   "level": 104.401649,
-   "dlog": 0.002442,
+   "level": 104.42581,
+   "dlog": 0.002673,
    "listing_share": 0.083333,
    "from_listings_only": false
   },
   {
    "month": "2026-12",
-   "level": 104.656904,
-   "dlog": 0.002442,
+   "level": 104.70535,
+   "dlog": 0.002673,
    "listing_share": 0.083333,
    "from_listings_only": false
   }
