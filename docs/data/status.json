@@ -3,8 +3,8 @@
     {
       "step": "official:mospi_cpi",
       "status": "ok",
-      "seconds": 1.6,
-      "detail": "up to date (6430 rows for 2026); latest 2026-10"
+      "seconds": 127.6,
+      "detail": "refreshed: 14146 -> 14789 rows; latest 2026-11"
     },
     {
       "step": "official:labour_bureau",
@@ -21,26 +21,26 @@
     {
       "step": "tariff:fuel_lpg_update",
       "status": "ok",
-      "seconds": 5.0,
+      "seconds": 4.5,
       "detail": "no price changes"
     },
     {
       "step": "tariff:mrp_live",
       "status": "ok",
       "seconds": 32.3,
-      "detail": "3781 products read; 0 price change(s); 13 pool SKU(s) missing from feed; promoted into index: none"
+      "detail": "3775 products read; 0 price change(s); 13 pool SKU(s) missing from feed; promoted into index: none"
     },
     {
       "step": "official:spliced_item",
       "status": "ok",
       "seconds": 0.1,
-      "detail": "9963 rows, 66 items, 2014-01..2026-10, 66 item splice offsets -> /home/runner/work/rpi/rpi/data/official/official_item_spliced.csv"
+      "detail": "10029 rows, 66 items, 2014-01..2026-11, 66 item splice offsets -> /home/runner/work/rpi/rpi/data/official/official_item_spliced.csv"
     },
     {
       "step": "tariff:registers",
       "status": "error",
       "seconds": 0.0,
-      "detail": "RuntimeError: STALE REGISTER: R002: last change 2026-07-01 (165 d ago, review cycle 150 d) - GUVNL/DISCOM FPPAS circulars; Gujarat energy dept releases; add a row to data/fppas_schedule.csv | R003: last change 2026-06-07 (189 d ago, review cycle 120 d) - LPG monthly revision (auto-checked from goodr"
+      "detail": "RuntimeError: STALE REGISTER: R002: last change 2026-07-01 (166 d ago, review cycle 150 d) - GUVNL/DISCOM FPPAS circulars; Gujarat energy dept releases; add a row to data/fppas_schedule.csv | R003: last change 2026-06-07 (190 d ago, review cycle 120 d) - LPG monthly revision (auto-checked from goodr"
     },
     {
       "step": "reset:tariff_series",
@@ -57,8 +57,8 @@
     {
       "step": "check:doca_mirror",
       "status": "ok",
-      "seconds": 7.6,
-      "detail": "41/41 commodities identical to DoCA home page (2026-12-13)"
+      "seconds": 7.5,
+      "detail": "41/41 commodities identical to DoCA home page (2026-12-14)"
     },
     {
       "step": "accrue:instamart_rajkot",
@@ -69,13 +69,13 @@
     {
       "step": "accrue:rajkot_shops",
       "status": "ok",
-      "seconds": 3.7,
+      "seconds": 2.8,
       "detail": "40 quotes; green_force 22/22 priced; hathi_masala 6/6 priced; rani_oil 12/12 priced; WIRED for ['F001', 'F004', 'F007', 'F016']"
     },
     {
       "step": "accrue:apple_store",
       "status": "ok",
-      "seconds": 0.2,
+      "seconds": 0.4,
       "detail": "0 quotes; apple.com HTTP 403; SHADOW: no item switched, nothing reaches the index"
     },
     {
@@ -87,19 +87,19 @@
     {
       "step": "accrue:onemg_medicine",
       "status": "ok",
-      "seconds": 1.1,
+      "seconds": 1.4,
       "detail": "1 quotes; ok; SHADOW: no item switched, nothing reaches the index"
     },
     {
       "step": "accrue:green_mercado",
       "status": "ok",
-      "seconds": 14.5,
+      "seconds": 13.3,
       "detail": "0 quotes; skipped: ['F021 store closed', 'F022 store closed', 'F023 store closed', 'F025 store closed']; SHADOW: no item switched, nothing reaches the index"
     },
     {
       "step": "ingest:tariff",
       "status": "ok",
-      "seconds": 1.4,
+      "seconds": 1.3,
       "detail": "{'source': 'tariff', 'status': 'ok', 'records': 291, 'accepted': 291, 'rejected': 0, 'message': ''}"
     },
     {
@@ -111,31 +111,31 @@
     {
       "step": "ingest:mandi_gondal",
       "status": "ok",
-      "seconds": 0.2,
+      "seconds": 0.1,
       "detail": "{'source': 'mandi_gondal', 'status': 'error', 'records': 0, 'accepted': 0, 'rejected': 0, 'message': 'RuntimeError: HTTP 403 for https://www.commodityonline.com/mandi/gujarat/rajkot/gondal-vegmarket-gondal/potato'}"
     },
     {
       "step": "ingest:mandi_rajkot_apmc",
       "status": "ok",
-      "seconds": 5.3,
+      "seconds": 5.1,
       "detail": "{'source': 'mandi_rajkot_apmc', 'status': 'ok', 'records': 21, 'accepted': 21, 'rejected': 0, 'message': ''}"
     },
     {
       "step": "ingest:mandi_rajkot_veg",
       "status": "ok",
-      "seconds": 8.0,
+      "seconds": 8.3,
       "detail": "{'source': 'mandi_rajkot_veg', 'status': 'ok', 'records': 20, 'accepted': 20, 'rejected': 0, 'message': ''}"
     },
     {
       "step": "ingest:mandi_rajkot_district",
       "status": "ok",
-      "seconds": 21.9,
+      "seconds": 21.6,
       "detail": "{'source': 'mandi_rajkot_district', 'status': 'ok', 'records': 72, 'accepted': 72, 'rejected': 0, 'message': ''}"
     },
     {
       "step": "ingest:yard_rajkot_board",
       "status": "ok",
-      "seconds": 1.9,
+      "seconds": 2.1,
       "detail": "{'source': 'yard_rajkot_board', 'status': 'ok', 'records': 1, 'accepted': 1, 'rejected': 0, 'message': ''}"
     },
     {
@@ -147,26 +147,26 @@
     {
       "step": "ingest:necc_ahmedabad",
       "status": "ok",
-      "seconds": 43.2,
+      "seconds": 20.1,
       "detail": "{'source': 'necc_ahmedabad', 'status': 'ok', 'records': 29, 'accepted': 29, 'rejected': 0, 'message': ''}"
     },
     {
       "step": "ingest:dmart_ahmedabad",
       "status": "ok",
-      "seconds": 1.5,
+      "seconds": 1.4,
       "detail": "{'source': 'dmart_ahmedabad', 'status': 'error', 'records': 0, 'accepted': 0, 'rejected': 0, 'message': 'DmartBlocked: HTTP 403 from digital.dmart.in for category 240235 (rate-limit/WAF or unreachable from this network); DMart skipped'}"
     },
     {
       "step": "ingest:doca_rajkot",
       "status": "ok",
       "seconds": 26.8,
-      "detail": "{'source': 'doca_rajkot', 'status': 'ok', 'records': 55972, 'accepted': 55972, 'rejected': 0, 'message': ''}"
+      "detail": "{'source': 'doca_rajkot', 'status': 'ok', 'records': 55986, 'accepted': 55986, 'rejected': 0, 'message': ''}"
     },
     {
       "step": "ingest:doca_national",
       "status": "ok",
-      "seconds": 17.2,
-      "detail": "{'source': 'doca_national', 'status': 'ok', 'records': 2136, 'accepted': 2136, 'rejected': 0, 'message': ''}"
+      "seconds": 9.2,
+      "detail": "{'source': 'doca_national', 'status': 'ok', 'records': 2139, 'accepted': 2139, 'rejected': 0, 'message': ''}"
     },
     {
       "step": "ingest:instamart_rajkot",
@@ -208,19 +208,19 @@
       "step": "ingest:rajkot_shops",
       "status": "ok",
       "seconds": 0.0,
-      "detail": "{'source': 'rajkot_shops', 'status': 'ok', 'records': 604, 'accepted': 604, 'rejected': 0, 'message': ''}"
+      "detail": "{'source': 'rajkot_shops', 'status': 'ok', 'records': 620, 'accepted': 620, 'rejected': 0, 'message': ''}"
     },
     {
       "step": "ingest:hathway_broadband",
       "status": "ok",
       "seconds": 0.0,
-      "detail": "{'source': 'hathway_broadband', 'status': 'ok', 'records': 49, 'accepted': 49, 'rejected': 0, 'message': ''}"
+      "detail": "{'source': 'hathway_broadband', 'status': 'ok', 'records': 50, 'accepted': 50, 'rejected': 0, 'message': ''}"
     },
     {
       "step": "ingest:official_link",
       "status": "ok",
       "seconds": 0.1,
-      "detail": "{'source': 'official_link', 'status': 'ok', 'records': 784, 'accepted': 784, 'rejected': 0, 'message': ''}"
+      "detail": "{'source': 'official_link', 'status': 'ok', 'records': 794, 'accepted': 794, 'rejected': 0, 'message': ''}"
     },
     {
       "step": "trim:official_overlap",
@@ -231,13 +231,13 @@
     {
       "step": "crosscheck:apmc",
       "status": "ok",
-      "seconds": 2.9,
+      "seconds": 2.7,
       "detail": "Rajkot:F001=agree, Rajkot:F003=agree, Rajkot:F004=agree, Gondal:F001=agree, Gondal:F003=agree, Gondal:F004=agree, Gondal:F005=agree"
     },
     {
       "step": "crosscheck:ibja",
       "status": "error",
-      "seconds": 2.0,
+      "seconds": 1.6,
       "detail": "RuntimeError: IBJA CROSS-CHECK DISAGREES (goodreturns outside the pre-set band around the IBJA benchmark): ['P006']"
     },
     {
@@ -249,14 +249,14 @@
     {
       "step": "screen:shadow_sources",
       "status": "ok",
-      "seconds": 0.5,
-      "detail": "rajkot_shops: 11 items (12.38% of weight), last quote 2026-12-13, gate {'pass': 0, 'fail': 0, 'pending': 11}; apple_store: 1 items (0.59% of weight), last quote 2026-10-15, gate {'pass': 0, 'fail': 0, 'pending': 1}; hathway_broadband: 1 items (0.12% of weight), last quote 2026-12-13, gate {'pass': 0"
+      "seconds": 0.4,
+      "detail": "rajkot_shops: 11 items (12.38% of weight), last quote 2026-12-14, gate {'pass': 0, 'fail': 0, 'pending': 11}; apple_store: 1 items (0.59% of weight), last quote 2026-10-15, gate {'pass': 0, 'fail': 0, 'pending': 1}; hathway_broadband: 1 items (0.12% of weight), last quote 2026-12-14, gate {'pass': 0"
     },
     {
       "step": "log:prereg",
       "status": "error",
-      "seconds": 1.0,
-      "detail": "RuntimeError: PREREG CUSUM FLAG: logged 42 new prediction(s), 0 official item-month(s) stamped; 42 target(s) scored over 16 item(s); flagged ['F002', 'F013', 'F025', 'F026']"
+      "seconds": 0.9,
+      "detail": "RuntimeError: PREREG CUSUM FLAG: logged 21 new prediction(s), 42 official item-month(s) stamped; 63 target(s) scored over 21 item(s); flagged ['F001', 'F002', 'F013', 'F025', 'F026']"
     },
     {
       "step": "screen:doca_retail",
@@ -267,20 +267,20 @@
     {
       "step": "screen:doca_national",
       "status": "ok",
-      "seconds": 12.8,
-      "detail": "F012 pending (corr=0.39, drift=0.052); F014 pending (corr=0.18, drift=0.017); F015 pass (corr=0.14, drift=0.031); F016 pass (corr=0.38, drift=0.157); eligible to wire: ['F015', 'F016']"
+      "seconds": 11.4,
+      "detail": "F012 pending (corr=0.47, drift=0.048); F014 pending (corr=0.19, drift=0.019); F015 pass (corr=0.16, drift=0.044); F016 pass (corr=0.42, drift=0.168); eligible to wire: ['F015', 'F016']"
     },
     {
       "step": "screen:jockey_mrp",
       "status": "ok",
       "seconds": 3.4,
-      "detail": "C001 pending (n=22, corr=-0.38, drift=0.059, 25 SKUs); C002 pending (n=22, corr=0.2, drift=0.079, 13 SKUs)"
+      "detail": "C001 pending (n=23, corr=-0.29, drift=0.054, 25 SKUs); C002 pending (n=23, corr=0.21, drift=0.085, 13 SKUs)"
     },
     {
       "step": "accrue:rent_listings",
       "status": "ok",
-      "seconds": 35.1,
-      "detail": "3 new listing(s)/revision(s) from 18 page(s) of 18 list URL(s) (845 known, 6 newly discovered); 5 month(s) with >=25 kept listings; the panel feeds the SHADOW R001 candidate (screen:rent_listings_index)"
+      "seconds": 35.7,
+      "detail": "0 new listing(s)/revision(s) from 18 page(s) of 18 list URL(s) (860 known, 15 newly discovered); 5 month(s) with >=25 kept listings; the panel feeds the SHADOW R001 candidate (screen:rent_listings_index)"
     },
     {
       "step": "accrue:mrp_diary",
@@ -291,32 +291,32 @@
     {
       "step": "screen:ceat_tyres",
       "status": "ok",
-      "seconds": 25.7,
+      "seconds": 24.3,
       "detail": "47/47 pool SKUs quoted; T006 pending (n=14, corr=0.63, drift=0.117, 119 SKUs); diagnostic only, not wired"
     },
     {
       "step": "screen:vishal_clothing",
       "status": "ok",
-      "seconds": 87.7,
+      "seconds": 90.2,
       "detail": "34/44 pool products priced; 10 unreadable; C001 pending (n=1, corr=None, drift=None, 16 SKUs); C002 pending (n=1, corr=None, drift=None, 12 SKUs); C003 pending (n=1, corr=None, drift=None, 16 SKUs); WIRED as a pending-gate proxy (gate cannot be judged before ~Apr 2027)"
     },
     {
       "step": "screen:practo_doctor_fees",
       "status": "ok",
-      "seconds": 31.2,
+      "seconds": 31.3,
       "detail": "listing pages unreadable; M003 pending (n=1, corr=None, drift=None, 180 doctor-clinics); SCREEN ONLY, not wired (archive screen: listed fees stale, understate the official index)"
     },
     {
       "step": "screen:district_cinema",
       "status": "ok",
-      "seconds": 14.1,
+      "seconds": 14.2,
       "detail": "0/8 theatres priced (8 skipped: weekend page, <3 evening 2D shows, or unreadable); S001 pending (n=1, corr=None, drift=None, 7 theatres); WIRED as a pending-gate proxy"
     },
     {
       "step": "screen:fresha_salon",
       "status": "ok",
-      "seconds": 0.3,
-      "detail": "98/103 pool services priced; P004 pending (n=3, corr=None, drift=None, 103 services, ONE venue); WIRED as a pending-gate proxy"
+      "seconds": 0.7,
+      "detail": "94/103 pool services priced; P004 pending (n=3, corr=None, drift=None, 103 services, ONE venue); WIRED as a pending-gate proxy"
     },
     {
       "step": "screen:costpush_model",
@@ -328,31 +328,31 @@
       "step": "screen:rent_signal",
       "status": "ok",
       "seconds": 11.0,
-      "detail": "R001 WIRED (independent MODELLED, primary_source=rent_signal). Trend gate z=1.645: fail (cum gap -0.39 vs tol 0.52pp, 12m -0.41 vs 0.41pp); the monthly-correlation gate fails for every trend-type signal (v1 -0.19, v2 -0.19, v3 -0.19), which is why R001 uses the trend gate."
+      "detail": "R001 WIRED (independent MODELLED, primary_source=rent_signal). Trend gate z=1.645: fail (cum gap -0.39 vs tol 0.52pp, 12m -0.41 vs 0.41pp); the monthly-correlation gate fails for every trend-type signal (v1 -0.12, v2 -0.12, v3 -0.12), which is why R001 uses the trend gate."
     },
     {
       "step": "screen:rent_listings_index",
       "status": "ok",
-      "seconds": 13.4,
+      "seconds": 13.3,
       "detail": "726 listings; listing share of the 12-month window 8%; trend gate fail; accruing: listing share of the 12-month window 8%; usable months so far ['2026-10', '2026-11'] (the first usable month-on-month change needs two consecutive complete, non-survivor months; the first such pair can be 2026-12 and t"
     },
     {
       "step": "evaluate:nowcast",
       "status": "ok",
       "seconds": 0.3,
-      "detail": "own-trend h1 RMSE 0.585pp (zero 0.736, old peer-fill 0.055); 90% band +/-0.82% (h1), +/-1.36% (h2)"
+      "detail": "own-trend h1 RMSE 0.568pp (zero 0.714, old peer-fill 0.054); 90% band +/-0.82% (h1), +/-1.36% (h2)"
     },
     {
       "step": "build",
       "status": "ok",
       "seconds": 0,
-      "detail": "run 20261213T195948073772Z"
+      "detail": "run 20261214T222512920226Z"
     },
     {
       "step": "audit",
       "status": "ok",
-      "seconds": 1.3,
-      "detail": "{\"n_months\": 22, \"items_with_official_index\": 64, \"weight_share_with_official_index_pct\": 99.99657, \"rmse\": 0.38844783040636505, \"max_abs_error\": 1.1684309171804728, \"cum_change_replicated_pct\": 8.485"
+      "seconds": 1.4,
+      "detail": "{\"n_months\": 23, \"items_with_official_index\": 64, \"weight_share_with_official_index_pct\": 99.99657, \"rmse\": 0.45421551361096846, \"max_abs_error\": 1.1914087813212149, \"cum_change_replicated_pct\": 8.755"
     },
     {
       "step": "publish",
@@ -376,33 +376,32 @@
       "step": "log:nowcast_vintages",
       "status": "ok",
       "seconds": 0.0,
-      "detail": "logged 2 nowcast(s); 2 month(s) scored against later official data"
+      "detail": "logged 1 nowcast(s); 3 month(s) scored against later official data"
     }
   ],
-  "run_id": "20261213T195948073772Z",
+  "run_id": "20261214T222512920226Z",
   "publish": {
     "latest_period": "2026-12",
-    "index": 107.61,
-    "mom_pct": -0.22,
-    "yoy_pct": 5.78,
+    "index": 107.6,
+    "mom_pct": -0.24,
+    "yoy_pct": 5.77,
     "ci_95": [
-      107.15,
-      108.53
+      107.1,
+      108.49
     ],
     "ci_note": null,
-    "reference_period": "2026-10",
+    "reference_period": "2026-11",
     "nowcast_periods": [
-      "2026-11",
       "2026-12"
     ],
-    "reference_index": 108.31,
-    "reference_yoy_pct": 7.15,
+    "reference_index": 107.86,
+    "reference_yoy_pct": 6.22,
     "nowcast_band_90": [
-      106.16,
-      109.08
+      106.72,
+      108.48
     ],
     "observed_weight_share": 0.69,
-    "run_id": "20261213T195948073772Z",
+    "run_id": "20261214T222512920226Z",
     "weights_source": "APPROX: MoSPI CPI2024 all-India urban group shares x Gujarat-urban division weights implied from official indices (ridge lambda=0.001, hold-out RMSE 0.013 idx pts vs 0.133 for all-India weights); within-group weights recovered node by node from the published official index tree (rpi/hierweights.py, blocked-CV ridge, top-down redistribution of unmapped branches); covers 92.8% of basket | price-updated to 2025-01 with official item indices",
     "demo": false,
     "coverage_split": {
@@ -417,10 +416,10 @@
         "modelled (R001 rent: Labour Bureau housing-group model, trend-gated vs official; not an observed price)": 19.0,
         "proxy (wholesale mandi / NECC / DoCA national / DMart Ahmedabad shelf / regulated ceiling; see proxy_validation)": 20.8
       },
-      "ref_period": "2026-10",
+      "ref_period": "2026-11",
       "latest_period": "2026-12",
-      "observed_weight_pct_ref": 100.0,
-      "independent_weight_pct_ref": 89.3,
+      "observed_weight_pct_ref": 83.6,
+      "independent_weight_pct_ref": 72.9,
       "independent_weight_pct_latest": 69.2
     }
   },
@@ -568,8 +567,8 @@
     }
   ],
   "nowcast_realtime_score": {
-    "n_scored": 2,
-    "mean_abs_error_pct": 0.473,
+    "n_scored": 3,
+    "mean_abs_error_pct": 0.442,
     "rows": [
       {
         "period": "2026-09",
@@ -606,6 +605,24 @@
         "nowcast": 108.261,
         "realised": 108.306,
         "error_pct": -0.042
+      },
+      {
+        "period": "2026-11",
+        "vintage": "first",
+        "logged_on": "2026-11-01",
+        "h": 2,
+        "nowcast": 108.67,
+        "realised": 107.857,
+        "error_pct": 0.754
+      },
+      {
+        "period": "2026-11",
+        "vintage": "last",
+        "logged_on": "2026-12-13",
+        "h": 1,
+        "nowcast": 107.85,
+        "realised": 107.857,
+        "error_pct": -0.006
       }
     ]
   },
@@ -621,17 +638,17 @@
       "modelled (R001 rent: Labour Bureau housing-group model, trend-gated vs official; not an observed price)": 19.0,
       "proxy (wholesale mandi / NECC / DoCA national / DMart Ahmedabad shelf / regulated ceiling; see proxy_validation)": 20.8
     },
-    "ref_period": "2026-10",
+    "ref_period": "2026-11",
     "latest_period": "2026-12",
-    "observed_weight_pct_ref": 100.0,
-    "independent_weight_pct_ref": 89.3,
+    "observed_weight_pct_ref": 83.6,
+    "independent_weight_pct_ref": 72.9,
     "independent_weight_pct_latest": 69.2
   },
   "proxy_validation": [
     {
       "item_id": "F001",
       "source_id": "rajkot_shops",
-      "n_overlap": 1,
+      "n_overlap": 2,
       "corr": null,
       "drift": null,
       "verdict": "pending",
@@ -646,20 +663,20 @@
         "C": "pending"
       },
       "proxy_months": 3,
-      "official_months_after_proxy_start": 1,
+      "official_months_after_proxy_start": 2,
       "gate_type": "A/B/C"
     },
     {
       "item_id": "F002",
       "source_id": "doca_rajkot",
-      "n_overlap": 151,
+      "n_overlap": 152,
       "corr": -0.07,
-      "drift": 0.198,
+      "drift": 0.239,
       "verdict": "pass",
       "corr_12m": 0.03,
-      "r2": 0.53,
-      "slope": 1.099,
-      "drift_recent": 0.047,
+      "r2": 0.524,
+      "slope": 1.075,
+      "drift_recent": 0.084,
       "legs": [
         "C"
       ],
@@ -669,20 +686,20 @@
         "C": "pass"
       },
       "proxy_months": 156,
-      "official_months_after_proxy_start": 151,
+      "official_months_after_proxy_start": 152,
       "gate_type": "A/B/C"
     },
     {
       "item_id": "F003",
       "source_id": "doca_rajkot",
-      "n_overlap": 151,
-      "corr": 0.43,
-      "drift": 0.078,
+      "n_overlap": 152,
+      "corr": 0.44,
+      "drift": 0.093,
       "verdict": "pass",
       "corr_12m": 0.9,
-      "r2": 0.845,
-      "slope": 1.084,
-      "drift_recent": 0.059,
+      "r2": 0.846,
+      "slope": 1.082,
+      "drift_recent": 0.083,
       "legs": [
         "B",
         "C"
@@ -693,13 +710,13 @@
         "C": "pass"
       },
       "proxy_months": 156,
-      "official_months_after_proxy_start": 151,
+      "official_months_after_proxy_start": 152,
       "gate_type": "A/B/C"
     },
     {
       "item_id": "F004",
       "source_id": "rajkot_shops",
-      "n_overlap": 1,
+      "n_overlap": 2,
       "corr": null,
       "drift": null,
       "verdict": "pending",
@@ -714,20 +731,20 @@
         "C": "pending"
       },
       "proxy_months": 3,
-      "official_months_after_proxy_start": 1,
+      "official_months_after_proxy_start": 2,
       "gate_type": "A/B/C"
     },
     {
       "item_id": "F005",
       "source_id": "doca_rajkot",
-      "n_overlap": 151,
+      "n_overlap": 152,
       "corr": 0.65,
-      "drift": 0.089,
+      "drift": 0.079,
       "verdict": "pass",
       "corr_12m": 0.91,
       "r2": 0.921,
-      "slope": 1.332,
-      "drift_recent": 0.078,
+      "slope": 1.325,
+      "drift_recent": 0.039,
       "legs": [
         "A",
         "B",
@@ -739,20 +756,20 @@
         "C": "pass"
       },
       "proxy_months": 156,
-      "official_months_after_proxy_start": 151,
+      "official_months_after_proxy_start": 152,
       "gate_type": "A/B/C"
     },
     {
       "item_id": "F006",
       "source_id": "doca_rajkot",
-      "n_overlap": 151,
-      "corr": 0.58,
-      "drift": 0.002,
+      "n_overlap": 152,
+      "corr": 0.59,
+      "drift": 0.023,
       "verdict": "pass",
       "corr_12m": 0.78,
-      "r2": 0.898,
-      "slope": 1.079,
-      "drift_recent": 0.027,
+      "r2": 0.899,
+      "slope": 1.078,
+      "drift_recent": 0.007,
       "legs": [
         "A",
         "B",
@@ -764,13 +781,13 @@
         "C": "pass"
       },
       "proxy_months": 156,
-      "official_months_after_proxy_start": 151,
+      "official_months_after_proxy_start": 152,
       "gate_type": "A/B/C"
     },
     {
       "item_id": "F007",
       "source_id": "rajkot_shops",
-      "n_overlap": 1,
+      "n_overlap": 2,
       "corr": null,
       "drift": null,
       "verdict": "pending",
@@ -785,20 +802,20 @@
         "C": "pending"
       },
       "proxy_months": 3,
-      "official_months_after_proxy_start": 1,
+      "official_months_after_proxy_start": 2,
       "gate_type": "A/B/C"
     },
     {
       "item_id": "F008",
       "source_id": "doca_rajkot",
-      "n_overlap": 151,
+      "n_overlap": 152,
       "corr": 0.57,
-      "drift": 0.15,
+      "drift": 0.146,
       "verdict": "pass",
-      "corr_12m": 0.87,
-      "r2": 0.962,
-      "slope": 1.314,
-      "drift_recent": 0.027,
+      "corr_12m": 0.88,
+      "r2": 0.963,
+      "slope": 1.313,
+      "drift_recent": 0.005,
       "legs": [
         "B",
         "C"
@@ -809,7 +826,7 @@
         "C": "pass"
       },
       "proxy_months": 156,
-      "official_months_after_proxy_start": 151,
+      "official_months_after_proxy_start": 152,
       "gate_type": "A/B/C"
     },
     {
@@ -836,11 +853,11 @@
     {
       "item_id": "F011",
       "source_id": "doca_national",
-      "n_overlap": 22,
-      "corr": 0.66,
-      "drift": 0.015,
+      "n_overlap": 23,
+      "corr": 0.75,
+      "drift": 0.028,
       "verdict": "pass",
-      "corr_12m": 0.91,
+      "corr_12m": 0.96,
       "r2": null,
       "slope": null,
       "drift_recent": null,
@@ -854,7 +871,7 @@
         "C": "pending"
       },
       "proxy_months": 24,
-      "official_months_after_proxy_start": 22,
+      "official_months_after_proxy_start": 23,
       "gate_type": "A/B/C"
     },
     {
@@ -881,14 +898,14 @@
     {
       "item_id": "F013",
       "source_id": "doca_rajkot",
-      "n_overlap": 151,
+      "n_overlap": 152,
       "corr": 0.53,
-      "drift": 0.045,
+      "drift": 0.03,
       "verdict": "pass",
       "corr_12m": 0.9,
-      "r2": 0.91,
-      "slope": 1.095,
-      "drift_recent": 0.041,
+      "r2": 0.911,
+      "slope": 1.079,
+      "drift_recent": 0.055,
       "legs": [
         "A",
         "B",
@@ -900,13 +917,13 @@
         "C": "pass"
       },
       "proxy_months": 156,
-      "official_months_after_proxy_start": 151,
+      "official_months_after_proxy_start": 152,
       "gate_type": "A/B/C"
     },
     {
       "item_id": "F014",
       "source_id": "instamart_rajkot",
-      "n_overlap": 0,
+      "n_overlap": 1,
       "corr": null,
       "drift": null,
       "verdict": "pending",
@@ -921,7 +938,7 @@
         "C": "pending"
       },
       "proxy_months": 1,
-      "official_months_after_proxy_start": 0,
+      "official_months_after_proxy_start": 1,
       "gate_type": "A/B/C"
     },
     {
@@ -948,7 +965,7 @@
     {
       "item_id": "F016",
       "source_id": "rajkot_shops",
-      "n_overlap": 1,
+      "n_overlap": 2,
       "corr": null,
       "drift": null,
       "verdict": "pending",
@@ -963,7 +980,7 @@
         "C": "pending"
       },
       "proxy_months": 3,
-      "official_months_after_proxy_start": 1,
+      "official_months_after_proxy_start": 2,
       "gate_type": "A/B/C"
     },
     {
@@ -1032,11 +1049,11 @@
     {
       "item_id": "F020",
       "source_id": "doca_national",
-      "n_overlap": 22,
-      "corr": 0.87,
-      "drift": 0.011,
+      "n_overlap": 23,
+      "corr": 0.88,
+      "drift": 0.003,
       "verdict": "pass",
-      "corr_12m": -0.08,
+      "corr_12m": -0.12,
       "r2": null,
       "slope": null,
       "drift_recent": null,
@@ -1049,20 +1066,20 @@
         "C": "pending"
       },
       "proxy_months": 24,
-      "official_months_after_proxy_start": 22,
+      "official_months_after_proxy_start": 23,
       "gate_type": "A/B/C"
     },
     {
       "item_id": "F021",
       "source_id": "doca_rajkot",
-      "n_overlap": 151,
+      "n_overlap": 152,
       "corr": 0.57,
-      "drift": 0.263,
+      "drift": 0.274,
       "verdict": "pass",
       "corr_12m": 0.81,
-      "r2": 0.723,
+      "r2": 0.724,
       "slope": 0.993,
-      "drift_recent": 0.055,
+      "drift_recent": 0.05,
       "legs": [
         "B",
         "C"
@@ -1073,20 +1090,20 @@
         "C": "pass"
       },
       "proxy_months": 156,
-      "official_months_after_proxy_start": 151,
+      "official_months_after_proxy_start": 152,
       "gate_type": "A/B/C"
     },
     {
       "item_id": "F022",
       "source_id": "doca_rajkot",
-      "n_overlap": 151,
+      "n_overlap": 152,
       "corr": 0.68,
-      "drift": 0.336,
+      "drift": 0.196,
       "verdict": "pass",
       "corr_12m": 0.82,
-      "r2": 0.719,
-      "slope": 1.082,
-      "drift_recent": 0.115,
+      "r2": 0.722,
+      "slope": 1.075,
+      "drift_recent": 0.267,
       "legs": [
         "B"
       ],
@@ -1096,40 +1113,41 @@
         "C": "fail"
       },
       "proxy_months": 156,
-      "official_months_after_proxy_start": 151,
+      "official_months_after_proxy_start": 152,
       "gate_type": "A/B/C"
     },
     {
       "item_id": "F023",
       "source_id": "doca_rajkot",
-      "n_overlap": 151,
+      "n_overlap": 152,
       "corr": 0.78,
-      "drift": 0.616,
+      "drift": 0.552,
       "verdict": "pass",
       "corr_12m": 0.64,
       "r2": 0.64,
       "slope": 0.957,
-      "drift_recent": 0.171,
+      "drift_recent": 0.022,
       "legs": [
-        "B"
+        "B",
+        "C"
       ],
       "leg_status": {
         "A": "fail",
         "B": "pass",
-        "C": "fail"
+        "C": "pass"
       },
       "proxy_months": 156,
-      "official_months_after_proxy_start": 151,
+      "official_months_after_proxy_start": 152,
       "gate_type": "A/B/C"
     },
     {
       "item_id": "F024",
       "source_id": "doca_national",
-      "n_overlap": 22,
-      "corr": 0.46,
-      "drift": 0.134,
+      "n_overlap": 23,
+      "corr": 0.47,
+      "drift": 0.128,
       "verdict": "pass",
-      "corr_12m": 0.6,
+      "corr_12m": 0.72,
       "r2": null,
       "slope": null,
       "drift_recent": null,
@@ -1142,13 +1160,13 @@
         "C": "pending"
       },
       "proxy_months": 24,
-      "official_months_after_proxy_start": 22,
+      "official_months_after_proxy_start": 23,
       "gate_type": "A/B/C"
     },
     {
       "item_id": "F025",
       "source_id": "mandi_gondal",
-      "n_overlap": 2,
+      "n_overlap": 3,
       "corr": null,
       "drift": null,
       "verdict": "pending",
@@ -1163,20 +1181,20 @@
         "C": "pending"
       },
       "proxy_months": 4,
-      "official_months_after_proxy_start": 2,
+      "official_months_after_proxy_start": 3,
       "gate_type": "A/B/C"
     },
     {
       "item_id": "F026",
       "source_id": "doca_rajkot",
-      "n_overlap": 151,
+      "n_overlap": 152,
       "corr": 0.19,
-      "drift": 0.261,
+      "drift": 0.277,
       "verdict": "pass",
       "corr_12m": 0.41,
-      "r2": 0.673,
-      "slope": 0.62,
-      "drift_recent": 0.041,
+      "r2": 0.682,
+      "slope": 0.619,
+      "drift_recent": 0.067,
       "legs": [
         "C"
       ],
@@ -1186,7 +1204,7 @@
         "C": "pass"
       },
       "proxy_months": 156,
-      "official_months_after_proxy_start": 151,
+      "official_months_after_proxy_start": 152,
       "gate_type": "A/B/C"
     },
     {
@@ -1207,7 +1225,7 @@
         "C": "pending"
       },
       "proxy_months": 1,
-      "official_months_after_proxy_start": 1,
+      "official_months_after_proxy_start": 2,
       "gate_type": "A/B/C"
     },
     {
@@ -1228,7 +1246,7 @@
         "C": "pending"
       },
       "proxy_months": 1,
-      "official_months_after_proxy_start": 1,
+      "official_months_after_proxy_start": 2,
       "gate_type": "A/B/C"
     },
     {
@@ -1249,23 +1267,23 @@
         "C": "pending"
       },
       "proxy_months": 1,
-      "official_months_after_proxy_start": 1,
+      "official_months_after_proxy_start": 2,
       "gate_type": "A/B/C"
     },
     {
       "item_id": "R001",
       "source_id": "rent_signal",
-      "n_overlap": 22,
+      "n_overlap": 23,
       "corr": null,
       "drift": 0.004,
       "verdict": "fail",
       "gate": "trend",
-      "gap_cum_pp": -0.42,
-      "tol_cum_pp": 0.53,
-      "gap_12m_pp": -0.59,
+      "gap_cum_pp": -0.44,
+      "tol_cum_pp": 0.54,
+      "gap_12m_pp": -0.72,
       "tol_12m_pp": 0.4,
       "proxy_months": 24,
-      "official_months_after_proxy_start": 22,
+      "official_months_after_proxy_start": 23,
       "gate_type": "trend",
       "legs": [],
       "leg_status": {
@@ -1277,7 +1295,7 @@
     {
       "item_id": "H001",
       "source_id": "instamart_rajkot",
-      "n_overlap": 0,
+      "n_overlap": 1,
       "corr": null,
       "drift": null,
       "verdict": "pending",
@@ -1292,13 +1310,13 @@
         "C": "pending"
       },
       "proxy_months": 1,
-      "official_months_after_proxy_start": 0,
+      "official_months_after_proxy_start": 1,
       "gate_type": "A/B/C"
     },
     {
       "item_id": "H002",
       "source_id": "instamart_rajkot",
-      "n_overlap": 0,
+      "n_overlap": 1,
       "corr": null,
       "drift": null,
       "verdict": "pending",
@@ -1313,7 +1331,7 @@
         "C": "pending"
       },
       "proxy_months": 1,
-      "official_months_after_proxy_start": 0,
+      "official_months_after_proxy_start": 1,
       "gate_type": "A/B/C"
     },
     {
@@ -1355,7 +1373,7 @@
         "C": "pending"
       },
       "proxy_months": 1,
-      "official_months_after_proxy_start": 1,
+      "official_months_after_proxy_start": 2,
       "gate_type": "A/B/C"
     },
     {
@@ -1382,7 +1400,7 @@
     {
       "item_id": "K003",
       "source_id": "hathway_broadband",
-      "n_overlap": 1,
+      "n_overlap": 2,
       "corr": null,
       "drift": null,
       "verdict": "pending",
@@ -1397,7 +1415,7 @@
         "C": "pending"
       },
       "proxy_months": 3,
-      "official_months_after_proxy_start": 1,
+      "official_months_after_proxy_start": 2,
       "gate_type": "A/B/C"
     },
     {
@@ -1418,17 +1436,17 @@
         "C": "pending"
       },
       "proxy_months": 1,
-      "official_months_after_proxy_start": 1,
+      "official_months_after_proxy_start": 2,
       "gate_type": "A/B/C"
     },
     {
       "item_id": "E001",
       "source_id": "frc_rajkot",
-      "n_overlap": 22,
-      "corr": 0.64,
-      "drift": 0.006,
+      "n_overlap": 23,
+      "corr": 0.65,
+      "drift": 0.008,
       "verdict": "pass",
-      "corr_12m": -0.9,
+      "corr_12m": -0.91,
       "r2": null,
       "slope": null,
       "drift_recent": null,
@@ -1441,7 +1459,7 @@
         "C": "pending"
       },
       "proxy_months": 24,
-      "official_months_after_proxy_start": 22,
+      "official_months_after_proxy_start": 23,
       "gate_type": "A/B/C"
     },
     {
@@ -1546,7 +1564,7 @@
         "C": "pending"
       },
       "proxy_months": 3,
-      "official_months_after_proxy_start": 20,
+      "official_months_after_proxy_start": 21,
       "gate_type": "A/B/C"
     }
   ],
@@ -1668,212 +1686,212 @@
   "doca_mirror_check": [
     {
       "commodity": "Rice",
-      "doca": 47.91,
-      "mirror": 47.91,
+      "doca": 48.42,
+      "mirror": 48.42,
       "verdict": "agree"
     },
     {
       "commodity": "Broken Rice",
-      "doca": 33.55,
-      "mirror": 33.55,
+      "doca": 34.93,
+      "mirror": 34.93,
       "verdict": "agree"
     },
     {
       "commodity": "Wheat",
-      "doca": 33.17,
-      "mirror": 33.17,
+      "doca": 32.86,
+      "mirror": 32.86,
       "verdict": "agree"
     },
     {
       "commodity": "Atta (Wheat)",
-      "doca": 38.43,
-      "mirror": 38.43,
+      "doca": 38.24,
+      "mirror": 38.24,
       "verdict": "agree"
     },
     {
       "commodity": "Maida (wheat)",
-      "doca": 42.05,
-      "mirror": 42.05,
+      "doca": 43.21,
+      "mirror": 43.21,
       "verdict": "agree"
     },
     {
       "commodity": "Suji (whole)",
-      "doca": 45.79,
-      "mirror": 45.79,
+      "doca": 48.04,
+      "mirror": 48.04,
       "verdict": "agree"
     },
     {
       "commodity": "Bajra (whole)",
-      "doca": 39.2,
-      "mirror": 39.2,
+      "doca": 38.98,
+      "mirror": 38.98,
       "verdict": "agree"
     },
     {
       "commodity": "Jowar (whole)",
-      "doca": 47.03,
-      "mirror": 47.03,
+      "doca": 46.68,
+      "mirror": 46.68,
       "verdict": "agree"
     },
     {
       "commodity": "Ragi (whole)",
-      "doca": 56.4,
-      "mirror": 56.4,
+      "doca": 55.96,
+      "mirror": 55.96,
       "verdict": "agree"
     },
     {
       "commodity": "Gram Dal",
-      "doca": 95.82,
-      "mirror": 95.82,
+      "doca": 96.8,
+      "mirror": 96.8,
       "verdict": "agree"
     },
     {
       "commodity": "Tur/Arhar Dal",
-      "doca": 136.43,
-      "mirror": 136.43,
+      "doca": 136.87,
+      "mirror": 136.87,
       "verdict": "agree"
     },
     {
       "commodity": "Urad Dal",
-      "doca": 127.05,
-      "mirror": 127.05,
+      "doca": 127.39,
+      "mirror": 127.39,
       "verdict": "agree"
     },
     {
       "commodity": "Moong Dal",
-      "doca": 114.82,
-      "mirror": 114.82,
+      "doca": 115.73,
+      "mirror": 115.73,
       "verdict": "agree"
     },
     {
       "commodity": "Masoor Dal",
-      "doca": 89.3,
-      "mirror": 89.3,
+      "doca": 90.95,
+      "mirror": 90.95,
       "verdict": "agree"
     },
     {
       "commodity": "Besan",
-      "doca": 100.44,
-      "mirror": 100.44,
+      "doca": 100.66,
+      "mirror": 100.66,
       "verdict": "agree"
     },
     {
       "commodity": "Groundnut Oil (Packed)",
-      "doca": 211.84,
-      "mirror": 211.84,
+      "doca": 212.97,
+      "mirror": 212.97,
       "verdict": "agree"
     },
     {
       "commodity": "Mustard Oil (Packed)",
-      "doca": 224.84,
-      "mirror": 224.84,
+      "doca": 225.15,
+      "mirror": 225.15,
       "verdict": "agree"
     },
     {
       "commodity": "Vanaspati (Packed)",
-      "doca": 167.9,
-      "mirror": 167.9,
+      "doca": 169.95,
+      "mirror": 169.95,
       "verdict": "agree"
     },
     {
       "commodity": "Soya Oil (Packed)",
-      "doca": 169.28,
-      "mirror": 169.28,
+      "doca": 170.08,
+      "mirror": 170.08,
       "verdict": "agree"
     },
     {
       "commodity": "Sunflower Oil (Packed)",
-      "doca": 190.01,
-      "mirror": 190.01,
+      "doca": 190.84,
+      "mirror": 190.84,
       "verdict": "agree"
     },
     {
       "commodity": "Palm Oil (Packed)",
-      "doca": 148.34,
-      "mirror": 148.34,
+      "doca": 149.68,
+      "mirror": 149.68,
       "verdict": "agree"
     },
     {
       "commodity": "Potato",
-      "doca": 21.97,
-      "mirror": 21.97,
+      "doca": 22.89,
+      "mirror": 22.89,
       "verdict": "agree"
     },
     {
       "commodity": "Onion",
-      "doca": 46.15,
-      "mirror": 46.15,
+      "doca": 47.95,
+      "mirror": 47.95,
       "verdict": "agree"
     },
     {
       "commodity": "Tomato",
-      "doca": 32.35,
-      "mirror": 32.35,
+      "doca": 35.5,
+      "mirror": 35.5,
       "verdict": "agree"
     },
     {
       "commodity": "Brinjal",
-      "doca": 39.88,
-      "mirror": 39.88,
+      "doca": 42.76,
+      "mirror": 42.76,
       "verdict": "agree"
     },
     {
       "commodity": "Ginger",
-      "doca": 30.06,
-      "mirror": 30.06,
+      "doca": 30.76,
+      "mirror": 30.76,
       "verdict": "agree"
     },
     {
       "commodity": "Garlic",
-      "doca": 44.75,
-      "mirror": 44.75,
+      "doca": 45.59,
+      "mirror": 45.59,
       "verdict": "agree"
     },
     {
       "commodity": "Black Pepper (whole)",
-      "doca": 89.38,
-      "mirror": 89.38,
+      "doca": 89.68,
+      "mirror": 89.68,
       "verdict": "agree"
     },
     {
       "commodity": "Coriander (whole)",
-      "doca": 45.52,
-      "mirror": 45.52,
+      "doca": 45.96,
+      "mirror": 45.96,
       "verdict": "agree"
     },
     {
       "commodity": "Cummin Seed (whole)",
-      "doca": 40.35,
-      "mirror": 40.35,
+      "doca": 41.14,
+      "mirror": 41.14,
       "verdict": "agree"
     },
     {
       "commodity": "Red Chillies (whole)",
-      "doca": 30.61,
-      "mirror": 30.61,
+      "doca": 30.96,
+      "mirror": 30.96,
       "verdict": "agree"
     },
     {
       "commodity": "Turmeric (powder)",
-      "doca": 16.7,
-      "mirror": 16.7,
+      "doca": 17.02,
+      "mirror": 17.02,
       "verdict": "agree"
     },
     {
       "commodity": "Milk @",
-      "doca": 61.69,
-      "mirror": 61.69,
+      "doca": 62.51,
+      "mirror": 62.51,
       "verdict": "agree"
     },
     {
       "commodity": "Desi Ghee",
-      "doca": 722.55,
-      "mirror": 722.55,
+      "doca": 717.3,
+      "mirror": 717.3,
       "verdict": "agree"
     },
     {
       "commodity": "Butter (Pasteurised)",
-      "doca": 62.32,
-      "mirror": 62.32,
+      "doca": 62.06,
+      "mirror": 62.06,
       "verdict": "agree"
     },
     {
@@ -1884,45 +1902,45 @@
     },
     {
       "commodity": "Sugar",
-      "doca": 60.65,
-      "mirror": 60.65,
+      "doca": 60.98,
+      "mirror": 60.98,
       "verdict": "agree"
     },
     {
       "commodity": "Gur",
-      "doca": 66.28,
-      "mirror": 66.28,
+      "doca": 67.43,
+      "mirror": 67.43,
       "verdict": "agree"
     },
     {
       "commodity": "Tea Loose",
-      "doca": 264.67,
-      "mirror": 264.67,
+      "doca": 277.23,
+      "mirror": 277.23,
       "verdict": "agree"
     },
     {
       "commodity": "Salt Pack (Iodised)",
-      "doca": 22.9,
-      "mirror": 22.9,
+      "doca": 22.62,
+      "mirror": 22.62,
       "verdict": "agree"
     },
     {
       "commodity": "Banana",
-      "doca": 46.24,
-      "mirror": 46.24,
+      "doca": 48.77,
+      "mirror": 48.77,
       "verdict": "agree"
     }
   ],
   "doca_screen": [
     {
-      "n_overlap": 151,
+      "n_overlap": 152,
       "corr": 0.17,
-      "drift": 0.16,
+      "drift": 0.177,
       "verdict": "fail",
       "corr_12m": 0.32,
       "r2": 0.827,
-      "slope": 1.108,
-      "drift_recent": 0.109,
+      "slope": 1.101,
+      "drift_recent": 0.107,
       "legs": [],
       "leg_status": {
         "A": "fail",
@@ -1933,17 +1951,17 @@
       "doca_commodity": 3,
       "panel": "rajkot-centre",
       "stale_share": 0.97,
-      "doca_change_pct": 52.1
+      "doca_change_pct": 52.3
     },
     {
-      "n_overlap": 151,
+      "n_overlap": 152,
       "corr": 0.07,
-      "drift": 0.127,
+      "drift": 0.111,
       "verdict": "fail",
       "corr_12m": 0.24,
-      "r2": 0.873,
+      "r2": 0.876,
       "slope": 1.089,
-      "drift_recent": 0.112,
+      "drift_recent": 0.121,
       "legs": [],
       "leg_status": {
         "A": "fail",
@@ -1954,17 +1972,17 @@
       "doca_commodity": 4,
       "panel": "rajkot-centre",
       "stale_share": 0.98,
-      "doca_change_pct": 102.3
+      "doca_change_pct": 102.5
     },
     {
-      "n_overlap": 28,
-      "corr": -0.38,
-      "drift": 0.228,
+      "n_overlap": 29,
+      "corr": -0.34,
+      "drift": 0.244,
       "verdict": "fail",
-      "corr_12m": -0.88,
-      "r2": 0.848,
-      "slope": -1.676,
-      "drift_recent": 0.076,
+      "corr_12m": -0.76,
+      "r2": 0.778,
+      "slope": -1.484,
+      "drift_recent": 0.073,
       "legs": [],
       "leg_status": {
         "A": "fail",
@@ -1978,14 +1996,14 @@
       "doca_change_pct": -13.3
     },
     {
-      "n_overlap": 28,
-      "corr": 0.2,
-      "drift": 0.107,
+      "n_overlap": 29,
+      "corr": 0.19,
+      "drift": 0.124,
       "verdict": "fail",
-      "corr_12m": 0.42,
-      "r2": 0.074,
-      "slope": 0.26,
-      "drift_recent": 0.004,
+      "corr_12m": 0.41,
+      "r2": 0.06,
+      "slope": 0.216,
+      "drift_recent": 0.079,
       "legs": [],
       "leg_status": {
         "A": "fail",
@@ -1999,14 +2017,14 @@
       "doca_change_pct": -2.2
     },
     {
-      "n_overlap": 151,
+      "n_overlap": 152,
       "corr": 0.43,
-      "drift": 0.246,
+      "drift": 0.268,
       "verdict": "pass",
       "corr_12m": 0.82,
-      "r2": 0.526,
-      "slope": 0.795,
-      "drift_recent": 0.022,
+      "r2": 0.53,
+      "slope": 0.796,
+      "drift_recent": 0.008,
       "legs": [
         "B",
         "C"
@@ -2023,14 +2041,14 @@
       "doca_change_pct": 25.5
     },
     {
-      "n_overlap": 151,
-      "corr": 0.33,
-      "drift": 0.125,
+      "n_overlap": 152,
+      "corr": 0.31,
+      "drift": 0.141,
       "verdict": "pass",
       "corr_12m": 0.25,
-      "r2": 0.932,
-      "slope": 0.766,
-      "drift_recent": 0.043,
+      "r2": 0.933,
+      "slope": 0.768,
+      "drift_recent": 0.028,
       "legs": [
         "C"
       ],
@@ -2046,14 +2064,14 @@
       "doca_change_pct": 54.5
     },
     {
-      "n_overlap": 29,
+      "n_overlap": 30,
       "corr": 0.01,
-      "drift": 0.214,
+      "drift": 0.355,
       "verdict": "fail",
-      "corr_12m": 0.05,
+      "corr_12m": -0.1,
       "r2": 0.174,
-      "slope": 0.421,
-      "drift_recent": 0.218,
+      "slope": 0.422,
+      "drift_recent": 0.172,
       "legs": [],
       "leg_status": {
         "A": "fail",
@@ -2067,9 +2085,9 @@
       "doca_change_pct": 181.6
     },
     {
-      "n_overlap": 10,
-      "corr": 0.28,
-      "drift": 0.085,
+      "n_overlap": 11,
+      "corr": 0.19,
+      "drift": 0.067,
       "verdict": "pending",
       "corr_12m": null,
       "r2": null,
@@ -2088,9 +2106,9 @@
       "doca_change_pct": 18.1
     },
     {
-      "n_overlap": 10,
-      "corr": 0.05,
-      "drift": 0.1,
+      "n_overlap": 11,
+      "corr": -0.04,
+      "drift": 0.083,
       "verdict": "pending",
       "corr_12m": null,
       "r2": null,
@@ -2109,14 +2127,14 @@
       "doca_change_pct": 20.0
     },
     {
-      "n_overlap": 28,
-      "corr": -0.46,
-      "drift": 0.326,
+      "n_overlap": 29,
+      "corr": -0.41,
+      "drift": 0.343,
       "verdict": "fail",
-      "corr_12m": -0.15,
-      "r2": 0.083,
-      "slope": -0.337,
-      "drift_recent": 0.104,
+      "corr_12m": -0.13,
+      "r2": 0.063,
+      "slope": -0.264,
+      "drift_recent": 0.102,
       "legs": [],
       "leg_status": {
         "A": "fail",
@@ -2130,14 +2148,14 @@
       "doca_change_pct": -15.8
     },
     {
-      "n_overlap": 28,
-      "corr": 0.24,
-      "drift": 0.134,
+      "n_overlap": 29,
+      "corr": 0.21,
+      "drift": 0.116,
       "verdict": "pass",
-      "corr_12m": 0.23,
-      "r2": 0.521,
-      "slope": 1.317,
-      "drift_recent": 0.017,
+      "corr_12m": 0.18,
+      "r2": 0.53,
+      "slope": 1.227,
+      "drift_recent": 0.006,
       "legs": [
         "C"
       ],
@@ -2153,14 +2171,14 @@
       "doca_change_pct": 33.3
     },
     {
-      "n_overlap": 28,
-      "corr": 0.14,
-      "drift": 0.154,
+      "n_overlap": 29,
+      "corr": 0.13,
+      "drift": 0.171,
       "verdict": "fail",
-      "corr_12m": -0.0,
-      "r2": 0.185,
-      "slope": -0.288,
-      "drift_recent": 0.145,
+      "corr_12m": 0.05,
+      "r2": 0.171,
+      "slope": -0.25,
+      "drift_recent": 0.127,
       "legs": [],
       "leg_status": {
         "A": "fail",
@@ -2174,14 +2192,14 @@
       "doca_change_pct": 0.0
     },
     {
-      "n_overlap": 28,
-      "corr": -0.48,
-      "drift": 0.228,
+      "n_overlap": 29,
+      "corr": -0.43,
+      "drift": 0.245,
       "verdict": "fail",
-      "corr_12m": -0.73,
-      "r2": 0.0,
-      "slope": 0.013,
-      "drift_recent": 0.09,
+      "corr_12m": -0.68,
+      "r2": 0.002,
+      "slope": 0.028,
+      "drift_recent": 0.075,
       "legs": [],
       "leg_status": {
         "A": "fail",
@@ -2195,14 +2213,14 @@
       "doca_change_pct": -7.1
     },
     {
-      "n_overlap": 28,
-      "corr": -0.38,
-      "drift": 1.001,
+      "n_overlap": 29,
+      "corr": -0.33,
+      "drift": 1.019,
       "verdict": "fail",
-      "corr_12m": -0.22,
-      "r2": 0.263,
-      "slope": -2.294,
-      "drift_recent": 0.181,
+      "corr_12m": -0.14,
+      "r2": 0.236,
+      "slope": -1.96,
+      "drift_recent": 0.137,
       "legs": [],
       "leg_status": {
         "A": "fail",
@@ -2216,14 +2234,14 @@
       "doca_change_pct": -57.1
     },
     {
-      "n_overlap": 28,
+      "n_overlap": 29,
       "corr": 0.06,
-      "drift": 0.082,
+      "drift": 0.098,
       "verdict": "fail",
-      "corr_12m": -0.32,
-      "r2": 0.004,
-      "slope": 0.023,
-      "drift_recent": 0.059,
+      "corr_12m": -0.41,
+      "r2": 0.002,
+      "slope": 0.015,
+      "drift_recent": 0.073,
       "legs": [],
       "leg_status": {
         "A": "fail",
@@ -2237,14 +2255,14 @@
       "doca_change_pct": -0.6
     },
     {
-      "n_overlap": 28,
-      "corr": 0.13,
-      "drift": 0.064,
+      "n_overlap": 29,
+      "corr": 0.12,
+      "drift": 0.089,
       "verdict": "fail",
-      "corr_12m": -0.63,
-      "r2": 0.184,
-      "slope": 0.497,
-      "drift_recent": 0.005,
+      "corr_12m": -0.48,
+      "r2": 0.249,
+      "slope": 0.509,
+      "drift_recent": 0.013,
       "legs": [],
       "leg_status": {
         "A": "fail",
@@ -2258,14 +2276,14 @@
       "doca_change_pct": 1.8
     },
     {
-      "n_overlap": 28,
-      "corr": 0.24,
-      "drift": 0.51,
+      "n_overlap": 29,
+      "corr": 0.25,
+      "drift": 0.546,
       "verdict": "fail",
       "corr_12m": 0.3,
-      "r2": 0.083,
-      "slope": -0.484,
-      "drift_recent": 0.106,
+      "r2": 0.103,
+      "slope": -0.517,
+      "drift_recent": 0.129,
       "legs": [],
       "leg_status": {
         "A": "fail",
@@ -2279,14 +2297,14 @@
       "doca_change_pct": -34.4
     },
     {
-      "n_overlap": 151,
+      "n_overlap": 152,
       "corr": 0.2,
-      "drift": 0.776,
+      "drift": 0.78,
       "verdict": "fail",
       "corr_12m": 0.47,
-      "r2": 0.011,
-      "slope": 0.089,
-      "drift_recent": 0.071,
+      "r2": 0.009,
+      "slope": 0.08,
+      "drift_recent": 0.069,
       "legs": [],
       "leg_status": {
         "A": "fail",
@@ -2300,14 +2318,14 @@
       "doca_change_pct": -21.2
     },
     {
-      "n_overlap": 151,
+      "n_overlap": 152,
       "corr": 0.04,
-      "drift": 0.498,
+      "drift": 0.515,
       "verdict": "fail",
       "corr_12m": 0.33,
-      "r2": 0.06,
-      "slope": 0.111,
-      "drift_recent": 0.098,
+      "r2": 0.063,
+      "slope": 0.113,
+      "drift_recent": 0.111,
       "legs": [],
       "leg_status": {
         "A": "fail",
@@ -2321,14 +2339,14 @@
       "doca_change_pct": 20.0
     },
     {
-      "n_overlap": 28,
-      "corr": -0.33,
-      "drift": 0.461,
+      "n_overlap": 29,
+      "corr": -0.34,
+      "drift": 0.449,
       "verdict": "fail",
-      "corr_12m": -0.11,
+      "corr_12m": 0.0,
       "r2": 0.0,
       "slope": 0.023,
-      "drift_recent": 0.128,
+      "drift_recent": 0.05,
       "legs": [],
       "leg_status": {
         "A": "fail",
@@ -2342,11 +2360,11 @@
       "doca_change_pct": -27.3
     },
     {
-      "n_overlap": 22,
-      "corr": 0.39,
-      "drift": 0.052,
+      "n_overlap": 23,
+      "corr": 0.47,
+      "drift": 0.048,
       "verdict": "pending",
-      "corr_12m": -0.51,
+      "corr_12m": -0.18,
       "r2": null,
       "slope": null,
       "drift_recent": null,
@@ -2361,11 +2379,11 @@
       "panel": "all-India"
     },
     {
-      "n_overlap": 22,
-      "corr": 0.18,
-      "drift": 0.017,
+      "n_overlap": 23,
+      "corr": 0.19,
+      "drift": 0.019,
       "verdict": "pending",
-      "corr_12m": -0.25,
+      "corr_12m": -0.19,
       "r2": null,
       "slope": null,
       "drift_recent": null,
@@ -2380,11 +2398,11 @@
       "panel": "all-India"
     },
     {
-      "n_overlap": 22,
-      "corr": 0.14,
-      "drift": 0.031,
+      "n_overlap": 23,
+      "corr": 0.16,
+      "drift": 0.044,
       "verdict": "pass",
-      "corr_12m": 0.71,
+      "corr_12m": 0.77,
       "r2": null,
       "slope": null,
       "drift_recent": null,
@@ -2401,11 +2419,11 @@
       "panel": "all-India"
     },
     {
-      "n_overlap": 22,
-      "corr": 0.38,
-      "drift": 0.157,
+      "n_overlap": 23,
+      "corr": 0.42,
+      "drift": 0.168,
       "verdict": "pass",
-      "corr_12m": 0.98,
+      "corr_12m": 0.96,
       "r2": null,
       "slope": null,
       "drift_recent": null,
@@ -2494,14 +2512,14 @@
     "usable_consecutive": 2,
     "listing_share_latest": 0.083,
     "gate_vs_official": {
-      "n_overlap": 22,
+      "n_overlap": 23,
       "corr": null,
-      "drift": 0.004,
+      "drift": 0.003,
       "verdict": "fail",
       "gate": "trend",
-      "gap_cum_pp": -0.42,
-      "tol_cum_pp": 0.53,
-      "gap_12m_pp": -0.59,
+      "gap_cum_pp": -0.31,
+      "tol_cum_pp": 0.54,
+      "gap_12m_pp": -0.58,
       "tol_12m_pp": 0.4
     },
     "verdict": "accruing: listing share of the 12-month window 8%; usable months so far ['2026-10', '2026-11'] (the first usable month-on-month change needs two consecutive complete, non-survivor months; the first such pair can be 2026-12 and the month after)"
@@ -2510,7 +2528,7 @@
     "rajkot_shops": {
       "items": 11,
       "weight_pct": 12.38,
-      "last_quote": "2026-12-13",
+      "last_quote": "2026-12-14",
       "gate": {
         "pass": 0,
         "fail": 0,
@@ -2530,7 +2548,7 @@
     "hathway_broadband": {
       "items": 1,
       "weight_pct": 0.12,
-      "last_quote": "2026-12-13",
+      "last_quote": "2026-12-14",
       "gate": {
         "pass": 0,
         "fail": 0,
@@ -2540,7 +2558,7 @@
     "onemg_medicine": {
       "items": 1,
       "weight_pct": 1.52,
-      "last_quote": "2026-12-13",
+      "last_quote": "2026-12-14",
       "gate": {
         "pass": 0,
         "fail": 0,
@@ -2553,11 +2571,11 @@
       "item_id": "C001",
       "n_skus": 25,
       "last": 101.81,
-      "n_overlap": 22,
-      "corr": -0.38,
-      "drift": 0.059,
+      "n_overlap": 23,
+      "corr": -0.29,
+      "drift": 0.054,
       "verdict": "pending",
-      "corr_12m": -0.6,
+      "corr_12m": -0.37,
       "r2": null,
       "slope": null,
       "drift_recent": null,
@@ -2572,11 +2590,11 @@
       "item_id": "C002",
       "n_skus": 13,
       "last": 98.93,
-      "n_overlap": 22,
-      "corr": 0.2,
-      "drift": 0.079,
+      "n_overlap": 23,
+      "corr": 0.21,
+      "drift": 0.085,
       "verdict": "pending",
-      "corr_12m": -0.14,
+      "corr_12m": 0.17,
       "r2": null,
       "slope": null,
       "drift_recent": null,

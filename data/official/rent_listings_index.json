@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "item_id": "R001",
  "stock_rule": "dlog S = dlog M + mean_12(usable dlog N - dlog M)",
  "n_panel_rows": 774,
@@ -280,14 +280,14 @@
  ],
  "listing_share_latest": 0.083,
  "gate_vs_official": {
-  "n_overlap": 22,
+  "n_overlap": 23,
   "corr": null,
-  "drift": 0.004,
+  "drift": 0.003,
   "verdict": "fail",
   "gate": "trend",
-  "gap_cum_pp": -0.42,
-  "tol_cum_pp": 0.53,
-  "gap_12m_pp": -0.59,
+  "gap_cum_pp": -0.31,
+  "tol_cum_pp": 0.54,
+  "gap_12m_pp": -0.58,
   "tol_12m_pp": 0.4
  },
  "verdict": "accruing: listing share of the 12-month window 8%; usable months so far ['2026-10', '2026-11'] (the first usable month-on-month change needs two consecutive complete, non-survivor months; the first such pair can be 2026-12 and the month after)",

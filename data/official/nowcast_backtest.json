@@ -2,50 +2,50 @@
   "methods": {
     "zero_change": {
       "h1": {
-        "n": 13,
-        "rmse_pp": 0.736,
-        "bias_pp": -0.467
+        "n": 14,
+        "rmse_pp": 0.714,
+        "bias_pp": -0.455
       },
       "h2": {
-        "n": 12,
-        "rmse_pp": 1.419,
-        "bias_pp": -0.992
+        "n": 13,
+        "rmse_pp": 1.383,
+        "bias_pp": -0.98
       }
     },
     "own_trend": {
       "h1": {
-        "n": 13,
-        "rmse_pp": 0.585,
-        "bias_pp": -0.226
+        "n": 14,
+        "rmse_pp": 0.568,
+        "bias_pp": -0.192
       },
       "h2": {
-        "n": 12,
-        "rmse_pp": 1.103,
-        "bias_pp": -0.546
+        "n": 13,
+        "rmse_pp": 1.061,
+        "bias_pp": -0.497
       }
     },
     "own_trend_independents_exact": {
       "h1": {
-        "n": 13,
-        "rmse_pp": 0.05,
-        "bias_pp": -0.025
+        "n": 14,
+        "rmse_pp": 0.048,
+        "bias_pp": -0.022
       },
       "h2": {
-        "n": 12,
-        "rmse_pp": 0.097,
-        "bias_pp": -0.055
+        "n": 13,
+        "rmse_pp": 0.093,
+        "bias_pp": -0.052
       }
     },
     "old_division_peer_fill": {
       "h1": {
-        "n": 13,
-        "rmse_pp": 0.055,
-        "bias_pp": -0.016
+        "n": 14,
+        "rmse_pp": 0.054,
+        "bias_pp": -0.017
       },
       "h2": {
-        "n": 12,
-        "rmse_pp": 0.086,
-        "bias_pp": -0.045
+        "n": 13,
+        "rmse_pp": 0.087,
+        "bias_pp": -0.035
       }
     }
   },
@@ -60,21 +60,21 @@
     "h2_valid": true
   },
   "n_items": 66,
-  "n_months": 21,
+  "n_months": 22,
   "origin_range": [
     "2025-10",
-    "2026-10"
+    "2026-11"
   ],
   "note": "The 'independents exact' row assumes our independent items equal their official counterparts; real proxies are noisier, so it is an optimistic floor. The published band uses the conservative rule.",
   "band_short_sample": {
     "alpha": 0.1,
     "rule": "own_trend (conservative: independent items add no information)",
     "h1_abs_log": 0.01374,
-    "h1_n": 13,
+    "h1_n": 14,
     "h1_valid": true,
     "h2_abs_log": 0.02442,
-    "h2_n": 12,
+    "h2_n": 13,
     "h2_valid": true
   },
-  "generated": "2026-12-13"
+  "generated": "2026-12-14"
 }
