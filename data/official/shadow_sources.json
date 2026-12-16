@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-16",
  "rule": "shadow only: a candidate feeds the index after a recorded switch of primary_source in data/source_plan.csv, once it passes proxy_check.judge against the official item index",
  "candidates": {
   "rajkot_shops": {
-   "last_quote": "2026-12-14",
-   "n_quotes": 1516,
+   "last_quote": "2026-12-16",
+   "n_quotes": 1556,
    "items": [
     {
      "item_id": "F001",
@@ -69,7 +69,7 @@
      "vs_current_input": {
       "n_overlap": 3,
       "corr_mom": null,
-      "cum_gap_pp": -1.46
+      "cum_gap_pp": -1.57
      },
      "judgeable_from": "2027-04",
      "status": "accruing (2/6 months overlap the official index; judgeable from about 2027-04)"
@@ -103,7 +103,7 @@
      "vs_current_input": {
       "n_overlap": 3,
       "corr_mom": null,
-      "cum_gap_pp": -4.76
+      "cum_gap_pp": -4.82
      },
      "judgeable_from": "2027-04",
      "status": "accruing (2/6 months overlap the official index; judgeable from about 2027-04)"
@@ -171,7 +171,7 @@
      "vs_current_input": {
       "n_overlap": 3,
       "corr_mom": null,
-      "cum_gap_pp": -3.77
+      "cum_gap_pp": -3.81
      },
      "judgeable_from": "2027-04",
      "status": "accruing (2/6 months overlap the official index; judgeable from about 2027-04)"
@@ -205,7 +205,7 @@
      "vs_current_input": {
       "n_overlap": 3,
       "corr_mom": null,
-      "cum_gap_pp": 0.05
+      "cum_gap_pp": 0.18
      },
      "judgeable_from": "2027-04",
      "status": "accruing (2/6 months overlap the official index; judgeable from about 2027-04)"
@@ -239,7 +239,7 @@
      "vs_current_input": {
       "n_overlap": 3,
       "corr_mom": null,
-      "cum_gap_pp": -0.73
+      "cum_gap_pp": -0.68
      },
      "judgeable_from": "2027-04",
      "status": "accruing (2/6 months overlap the official index; judgeable from about 2027-04)"
@@ -273,7 +273,7 @@
      "vs_current_input": {
       "n_overlap": 3,
       "corr_mom": null,
-      "cum_gap_pp": -1.92
+      "cum_gap_pp": -1.83
      },
      "judgeable_from": "2027-04",
      "status": "accruing (2/6 months overlap the official index; judgeable from about 2027-04)"
@@ -307,7 +307,7 @@
      "vs_current_input": {
       "n_overlap": 3,
       "corr_mom": null,
-      "cum_gap_pp": -1.83
+      "cum_gap_pp": -1.97
      },
      "judgeable_from": "2027-04",
      "status": "accruing (2/6 months overlap the official index; judgeable from about 2027-04)"
@@ -341,7 +341,7 @@
      "vs_current_input": {
       "n_overlap": 3,
       "corr_mom": null,
-      "cum_gap_pp": 0.22
+      "cum_gap_pp": -0.19
      },
      "judgeable_from": "2027-04",
      "status": "accruing (2/6 months overlap the official index; judgeable from about 2027-04)"
@@ -375,7 +375,7 @@
      "vs_current_input": {
       "n_overlap": 3,
       "corr_mom": null,
-      "cum_gap_pp": -0.8
+      "cum_gap_pp": -0.86
      },
      "judgeable_from": "2027-04",
      "status": "accruing (2/6 months overlap the official index; judgeable from about 2027-04)"
@@ -425,8 +425,8 @@
    "weight_pct_covered": 0.59
   },
   "hathway_broadband": {
-   "last_quote": "2026-12-14",
-   "n_quotes": 50,
+   "last_quote": "2026-12-16",
+   "n_quotes": 51,
    "items": [
     {
      "item_id": "K003",
@@ -466,8 +466,8 @@
    "weight_pct_covered": 0.12
   },
   "onemg_medicine": {
-   "last_quote": "2026-12-14",
-   "n_quotes": 49,
+   "last_quote": "2026-12-16",
+   "n_quotes": 50,
    "items": [
     {
      "item_id": "M001",

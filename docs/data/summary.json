@@ -1,11 +1,11 @@
 {
   "latest_period": "2026-12",
-  "index": 107.6,
+  "index": 107.59,
   "mom_pct": -0.24,
   "yoy_pct": 5.77,
   "ci_95": [
     107.1,
-    108.49
+    108.5
   ],
   "ci_note": null,
   "reference_period": "2026-11",
@@ -19,7 +19,7 @@
     108.48
   ],
   "observed_weight_share": 0.69,
-  "run_id": "20261214T222512920226Z",
+  "run_id": "20261216T010816272939Z",
   "weights_source": "APPROX: MoSPI CPI2024 all-India urban group shares x Gujarat-urban division weights implied from official indices (ridge lambda=0.001, hold-out RMSE 0.013 idx pts vs 0.133 for all-India weights); within-group weights recovered node by node from the published official index tree (rpi/hierweights.py, blocked-CV ridge, top-down redistribution of unmapped branches); covers 92.8% of basket | price-updated to 2025-01 with official item indices",
   "demo": false,
   "coverage_split": {
