@@ -1544,14 +1544,14 @@ date,store,item_id,variant_id,pack,price,regular_price,qty_base,base_unit,unit_p
 2026-12-16,hathi_masala,F016,40146834915398,500g,235.0,235.0,500.0,g,470.0
 2026-12-16,hathi_masala,F016,40184563400774,200g,87.0,87.0,200.0,g,435.0
 2026-12-16,rani_oil,F008,1234,nflower Oil 1-Ltr Bottle,187.0,187.0,1000.0,ml,187.0
-2026-12-16,rani_oil,F008,653,Sunflower Oil 15-Ltr Tin,2530.0,2530.0,15000.0,ml,168.6667
+2026-12-16,rani_oil,F008,653,Sunflower Oil 15-Ltr Tin,2500.0,2500.0,15000.0,ml,166.6667
 2026-12-16,rani_oil,F008,648,unflower Oil 1-Ltr Pouch,184.0,184.0,1000.0,ml,184.0
-2026-12-16,rani_oil,F008,87, Sunflower Oil 5-Ltr Jar,860.0,860.0,5000.0,ml,172.0
-2026-12-16,rani_oil,F007,646,Cottonseed Oil 15-Kg Tin,2440.0,2440.0,15000.0,g,162.6667
-2026-12-16,rani_oil,F007,638,Cottonseed Oil 5-Ltr Jar,790.0,790.0,5000.0,ml,158.0
+2026-12-16,rani_oil,F008,87, Sunflower Oil 5-Ltr Jar,850.0,850.0,5000.0,ml,170.0
+2026-12-16,rani_oil,F007,646,Cottonseed Oil 15-Kg Tin,2430.0,2430.0,15000.0,g,162.0
+2026-12-16,rani_oil,F007,638,Cottonseed Oil 5-Ltr Jar,780.0,780.0,5000.0,ml,156.0
 2026-12-16,rani_oil,F007,633,ttonseed Oil 1-Ltr Pouch,164.0,164.0,1000.0,ml,164.0
 2026-12-16,rani_oil,F007,626,tonseed Oil 1-Ltr Bottle,167.0,167.0,1000.0,ml,167.0
-2026-12-16,rani_oil,F006,610, Groundnut Oil 15-Kg Tin,3120.0,3120.0,15000.0,g,208.0
+2026-12-16,rani_oil,F006,610, Groundnut Oil 15-Kg Tin,3100.0,3100.0,15000.0,g,206.6667
 2026-12-16,rani_oil,F006,598,roundnut Oil 1-Ltr Pouch,204.0,204.0,1000.0,ml,204.0
 2026-12-16,rani_oil,F006,596,oundnut Oil 1-Ltr Bottle,207.0,207.0,1000.0,ml,207.0
 2026-12-16,rani_oil,F006,92, Groundnut Oil 5 Ltr Jar,980.0,980.0,5000.0,ml,196.0
