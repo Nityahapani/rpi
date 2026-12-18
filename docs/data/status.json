@@ -3,13 +3,13 @@
     {
       "step": "official:mospi_cpi",
       "status": "ok",
-      "seconds": 1.5,
+      "seconds": 1.6,
       "detail": "up to date (7073 rows for 2026); latest 2026-11"
     },
     {
       "step": "official:labour_bureau",
       "status": "error",
-      "seconds": 1.3,
+      "seconds": 1.2,
       "detail": "RuntimeError: no CPI-IW letter link found on home page"
     },
     {
@@ -21,26 +21,26 @@
     {
       "step": "tariff:fuel_lpg_update",
       "status": "ok",
-      "seconds": 4.8,
+      "seconds": 4.7,
       "detail": "no price changes"
     },
     {
       "step": "tariff:mrp_live",
       "status": "ok",
       "seconds": 32.3,
-      "detail": "3780 products read; 0 price change(s); 14 pool SKU(s) missing from feed; promoted into index: none"
+      "detail": "3784 products read; 0 price change(s); 14 pool SKU(s) missing from feed; promoted into index: none"
     },
     {
       "step": "official:spliced_item",
       "status": "ok",
-      "seconds": 0.1,
+      "seconds": 0.2,
       "detail": "10029 rows, 66 items, 2014-01..2026-11, 66 item splice offsets -> /home/runner/work/rpi/rpi/data/official/official_item_spliced.csv"
     },
     {
       "step": "tariff:registers",
       "status": "error",
       "seconds": 0.0,
-      "detail": "RuntimeError: STALE REGISTER: R002: last change 2026-07-01 (169 d ago, review cycle 150 d) - GUVNL/DISCOM FPPAS circulars; Gujarat energy dept releases; add a row to data/fppas_schedule.csv | R003: last change 2026-06-07 (193 d ago, review cycle 120 d) - LPG monthly revision (auto-checked from goodr"
+      "detail": "RuntimeError: STALE REGISTER: R002: last change 2026-07-01 (170 d ago, review cycle 150 d) - GUVNL/DISCOM FPPAS circulars; Gujarat energy dept releases; add a row to data/fppas_schedule.csv | R003: last change 2026-06-07 (194 d ago, review cycle 120 d) - LPG monthly revision (auto-checked from goodr"
     },
     {
       "step": "reset:tariff_series",
@@ -56,9 +56,9 @@
     },
     {
       "step": "check:doca_mirror",
-      "status": "error",
-      "seconds": 9.2,
-      "detail": "RuntimeError: DoCA mirror NOT verified, DoCA feed skipped: 35/41 commodities identical to DoCA home page (2026-12-17); [{'commodity': 'Ragi (whole)', 'doca': 56.04, 'mirror': 55.99, 'verdict': 'DISAGREE'}, {'commodity': 'Tur/Arhar Dal', 'doca': 137.02, 'mirror': 136.87, 'verdict': 'DISAGREE'}, {'com"
+      "status": "ok",
+      "seconds": 10.3,
+      "detail": "41/41 commodities identical to DoCA home page (2026-12-17)"
     },
     {
       "step": "accrue:instamart_rajkot",
@@ -69,25 +69,25 @@
     {
       "step": "accrue:rajkot_shops",
       "status": "ok",
-      "seconds": 3.3,
+      "seconds": 3.0,
       "detail": "40 quotes; green_force 22/22 priced; hathi_masala 6/6 priced; rani_oil 12/12 priced; WIRED for ['F001', 'F004', 'F007', 'F016']"
     },
     {
       "step": "accrue:apple_store",
       "status": "ok",
-      "seconds": 0.9,
+      "seconds": 0.1,
       "detail": "0 quotes; apple.com HTTP 403; SHADOW: no item switched, nothing reaches the index"
     },
     {
       "step": "accrue:hathway_broadband",
-      "status": "error",
-      "seconds": 21.2,
-      "detail": "RobotsDisallowed: could not fetch robots.txt for https://www.hathway.com; refusing to proceed"
+      "status": "ok",
+      "seconds": 1.9,
+      "detail": "1 quotes; ok; WIRED for ['K003']"
     },
     {
       "step": "accrue:onemg_medicine",
       "status": "ok",
-      "seconds": 0.8,
+      "seconds": 1.0,
       "detail": "1 quotes; ok; SHADOW: no item switched, nothing reaches the index"
     },
     {
@@ -99,13 +99,13 @@
     {
       "step": "ingest:tariff",
       "status": "ok",
-      "seconds": 1.4,
+      "seconds": 2.4,
       "detail": "{'source': 'tariff', 'status': 'ok', 'records': 291, 'accepted': 291, 'rejected': 0, 'message': ''}"
     },
     {
       "step": "ingest:gr_metals",
       "status": "ok",
-      "seconds": 2.3,
+      "seconds": 2.4,
       "detail": "{'source': 'gr_metals', 'status': 'ok', 'records': 20, 'accepted': 20, 'rejected': 0, 'message': ''}"
     },
     {
@@ -117,44 +117,56 @@
     {
       "step": "ingest:mandi_rajkot_apmc",
       "status": "ok",
-      "seconds": 5.2,
+      "seconds": 5.1,
       "detail": "{'source': 'mandi_rajkot_apmc', 'status': 'ok', 'records': 21, 'accepted': 21, 'rejected': 0, 'message': ''}"
     },
     {
       "step": "ingest:mandi_rajkot_veg",
       "status": "ok",
-      "seconds": 8.1,
-      "detail": "{'source': 'mandi_rajkot_veg', 'status': 'ok', 'records': 24, 'accepted': 24, 'rejected': 0, 'message': ''}"
+      "seconds": 8.0,
+      "detail": "{'source': 'mandi_rajkot_veg', 'status': 'ok', 'records': 20, 'accepted': 20, 'rejected': 0, 'message': ''}"
     },
     {
       "step": "ingest:mandi_rajkot_district",
       "status": "ok",
-      "seconds": 21.3,
-      "detail": "{'source': 'mandi_rajkot_district', 'status': 'ok', 'records': 72, 'accepted': 72, 'rejected': 0, 'message': ''}"
+      "seconds": 21.8,
+      "detail": "{'source': 'mandi_rajkot_district', 'status': 'ok', 'records': 73, 'accepted': 73, 'rejected': 0, 'message': ''}"
     },
     {
       "step": "ingest:yard_rajkot_board",
       "status": "ok",
-      "seconds": 2.2,
+      "seconds": 2.6,
       "detail": "{'source': 'yard_rajkot_board', 'status': 'ok', 'records': 1, 'accepted': 1, 'rejected': 0, 'message': ''}"
     },
     {
       "step": "ingest:gr_png",
       "status": "ok",
-      "seconds": 0.5,
+      "seconds": 0.6,
       "detail": "{'source': 'gr_png', 'status': 'ok', 'records': 11, 'accepted': 11, 'rejected': 0, 'message': ''}"
     },
     {
       "step": "ingest:necc_ahmedabad",
       "status": "ok",
-      "seconds": 1.7,
+      "seconds": 2.0,
       "detail": "{'source': 'necc_ahmedabad', 'status': 'ok', 'records': 29, 'accepted': 29, 'rejected': 0, 'message': ''}"
     },
     {
       "step": "ingest:dmart_ahmedabad",
       "status": "ok",
-      "seconds": 0.9,
+      "seconds": 1.7,
       "detail": "{'source': 'dmart_ahmedabad', 'status': 'error', 'records': 0, 'accepted': 0, 'rejected': 0, 'message': 'DmartBlocked: HTTP 403 from digital.dmart.in for category 240235 (rate-limit/WAF or unreachable from this network); DMart skipped'}"
+    },
+    {
+      "step": "ingest:doca_rajkot",
+      "status": "ok",
+      "seconds": 27.9,
+      "detail": "{'source': 'doca_rajkot', 'status': 'ok', 'records': 56042, 'accepted': 56042, 'rejected': 0, 'message': ''}"
+    },
+    {
+      "step": "ingest:doca_national",
+      "status": "ok",
+      "seconds": 25.4,
+      "detail": "{'source': 'doca_national', 'status': 'ok', 'records': 2151, 'accepted': 2151, 'rejected': 0, 'message': ''}"
     },
     {
       "step": "ingest:instamart_rajkot",
@@ -171,7 +183,7 @@
     {
       "step": "ingest:frc_rajkot",
       "status": "ok",
-      "seconds": 0.0,
+      "seconds": 0.1,
       "detail": "{'source': 'frc_rajkot', 'status': 'ok', 'records': 24, 'accepted': 24, 'rejected': 0, 'message': ''}"
     },
     {
@@ -189,20 +201,20 @@
     {
       "step": "ingest:rent_signal",
       "status": "ok",
-      "seconds": 3.2,
+      "seconds": 6.3,
       "detail": "{'source': 'rent_signal', 'status': 'ok', 'records': 24, 'accepted': 24, 'rejected': 0, 'message': ''}"
     },
     {
       "step": "ingest:rajkot_shops",
       "status": "ok",
       "seconds": 0.0,
-      "detail": "{'source': 'rajkot_shops', 'status': 'ok', 'records': 652, 'accepted': 652, 'rejected': 0, 'message': ''}"
+      "detail": "{'source': 'rajkot_shops', 'status': 'ok', 'records': 668, 'accepted': 668, 'rejected': 0, 'message': ''}"
     },
     {
       "step": "ingest:hathway_broadband",
       "status": "ok",
       "seconds": 0.0,
-      "detail": "{'source': 'hathway_broadband', 'status': 'ok', 'records': 51, 'accepted': 51, 'rejected': 0, 'message': ''}"
+      "detail": "{'source': 'hathway_broadband', 'status': 'ok', 'records': 52, 'accepted': 52, 'rejected': 0, 'message': ''}"
     },
     {
       "step": "ingest:official_link",
@@ -225,50 +237,50 @@
     {
       "step": "crosscheck:ibja",
       "status": "error",
-      "seconds": 1.7,
+      "seconds": 1.9,
       "detail": "RuntimeError: IBJA CROSS-CHECK DISAGREES (goodreturns outside the pre-set band around the IBJA benchmark): ['P006']"
     },
     {
       "step": "validate:proxies",
       "status": "error",
-      "seconds": 0.9,
+      "seconds": 1.2,
       "detail": "RuntimeError: PROXY FAILS VALIDATION vs official item index: ['R001']"
     },
     {
       "step": "screen:shadow_sources",
       "status": "ok",
-      "seconds": 0.5,
-      "detail": "rajkot_shops: 11 items (12.38% of weight), last quote 2026-12-17, gate {'pass': 0, 'fail': 0, 'pending': 11}; apple_store: 1 items (0.59% of weight), last quote 2026-10-15, gate {'pass': 0, 'fail': 0, 'pending': 1}; hathway_broadband: 1 items (0.12% of weight), last quote 2026-12-16, gate {'pass': 0"
+      "seconds": 0.6,
+      "detail": "rajkot_shops: 11 items (12.38% of weight), last quote 2026-12-18, gate {'pass': 0, 'fail': 0, 'pending': 11}; apple_store: 1 items (0.59% of weight), last quote 2026-10-15, gate {'pass': 0, 'fail': 0, 'pending': 1}; hathway_broadband: 1 items (0.12% of weight), last quote 2026-12-18, gate {'pass': 0"
     },
     {
       "step": "log:prereg",
       "status": "error",
-      "seconds": 0.9,
+      "seconds": 1.4,
       "detail": "RuntimeError: PREREG CUSUM FLAG: logged 21 new prediction(s), 42 official item-month(s) stamped; 63 target(s) scored over 21 item(s); flagged ['F001', 'F002', 'F013', 'F025', 'F026']"
     },
     {
       "step": "screen:doca_retail",
       "status": "ok",
-      "seconds": 38.3,
+      "seconds": 38.4,
       "detail": "20 unwired DoCA series screened; eligible to wire: ['F004', 'F009', 'F016']"
     },
     {
       "step": "screen:doca_national",
       "status": "ok",
-      "seconds": 21.8,
+      "seconds": 17.2,
       "detail": "F012 pending (corr=0.47, drift=0.048); F014 pending (corr=0.19, drift=0.019); F015 pass (corr=0.16, drift=0.044); F016 pass (corr=0.42, drift=0.168); eligible to wire: ['F015', 'F016']"
     },
     {
       "step": "screen:jockey_mrp",
       "status": "ok",
-      "seconds": 3.5,
+      "seconds": 6.1,
       "detail": "C001 pending (n=23, corr=-0.29, drift=0.054, 25 SKUs); C002 pending (n=23, corr=0.21, drift=0.085, 13 SKUs)"
     },
     {
       "step": "accrue:rent_listings",
       "status": "ok",
-      "seconds": 35.4,
-      "detail": "0 new listing(s)/revision(s) from 18 page(s) of 18 list URL(s) (881 known, 13 newly discovered); 5 month(s) with >=25 kept listings; the panel feeds the SHADOW R001 candidate (screen:rent_listings_index)"
+      "seconds": 36.0,
+      "detail": "4 new listing(s)/revision(s) from 18 page(s) of 18 list URL(s) (885 known, 4 newly discovered); 5 month(s) with >=25 kept listings; the panel feeds the SHADOW R001 candidate (screen:rent_listings_index)"
     },
     {
       "step": "accrue:mrp_diary",
@@ -279,67 +291,67 @@
     {
       "step": "screen:ceat_tyres",
       "status": "ok",
-      "seconds": 27.6,
-      "detail": "47/47 pool SKUs quoted; T006 pending (n=14, corr=0.63, drift=0.117, 119 SKUs); diagnostic only, not wired"
+      "seconds": 28.5,
+      "detail": "45/47 pool SKUs quoted; T006 pending (n=14, corr=0.63, drift=0.117, 119 SKUs); diagnostic only, not wired"
     },
     {
       "step": "screen:vishal_clothing",
       "status": "ok",
-      "seconds": 90.0,
-      "detail": "34/44 pool products priced; 10 unreadable; C001 pending (n=1, corr=None, drift=None, 16 SKUs); C002 pending (n=1, corr=None, drift=None, 12 SKUs); C003 pending (n=1, corr=None, drift=None, 16 SKUs); WIRED as a pending-gate proxy (gate cannot be judged before ~Apr 2027)"
+      "seconds": 93.8,
+      "detail": "32/44 pool products priced; 12 unreadable; C001 pending (n=1, corr=None, drift=None, 16 SKUs); C002 pending (n=1, corr=None, drift=None, 12 SKUs); C003 pending (n=1, corr=None, drift=None, 16 SKUs); WIRED as a pending-gate proxy (gate cannot be judged before ~Apr 2027)"
     },
     {
       "step": "screen:practo_doctor_fees",
       "status": "ok",
-      "seconds": 31.2,
+      "seconds": 30.4,
       "detail": "listing pages unreadable; M003 pending (n=1, corr=None, drift=None, 180 doctor-clinics); SCREEN ONLY, not wired (archive screen: listed fees stale, understate the official index)"
     },
     {
       "step": "screen:district_cinema",
       "status": "ok",
-      "seconds": 15.0,
+      "seconds": 14.3,
       "detail": "0/8 theatres priced (8 skipped: weekend page, <3 evening 2D shows, or unreadable); S001 pending (n=1, corr=None, drift=None, 7 theatres); WIRED as a pending-gate proxy"
     },
     {
       "step": "screen:fresha_salon",
       "status": "ok",
-      "seconds": 0.7,
+      "seconds": 0.1,
       "detail": "94/103 pool services priced; P004 pending (n=3, corr=None, drift=None, 103 services, ONE venue); WIRED as a pending-gate proxy"
     },
     {
       "step": "screen:costpush_model",
       "status": "ok",
-      "seconds": 1.1,
+      "seconds": 1.6,
       "detail": "D003 fail (n=22, corr=0.33, drift=0.085); D001 fail (n=22, corr=0.26, drift=0.072); MODELLED proxy, SCREEN ONLY unless it passes the unchanged gate (not wired)"
     },
     {
       "step": "screen:rent_signal",
       "status": "ok",
-      "seconds": 11.2,
+      "seconds": 21.9,
       "detail": "R001 WIRED (independent MODELLED, primary_source=rent_signal). Trend gate z=1.645: fail (cum gap -0.39 vs tol 0.52pp, 12m -0.41 vs 0.41pp); the monthly-correlation gate fails for every trend-type signal (v1 -0.12, v2 -0.12, v3 -0.12), which is why R001 uses the trend gate."
     },
     {
       "step": "screen:rent_listings_index",
       "status": "ok",
-      "seconds": 13.3,
-      "detail": "727 listings; listing share of the 12-month window 8%; trend gate fail; accruing: listing share of the 12-month window 8%; usable months so far ['2026-10', '2026-11'] (the first usable month-on-month change needs two consecutive complete, non-survivor months; the first such pair can be 2026-12 and t"
+      "seconds": 18.5,
+      "detail": "731 listings; listing share of the 12-month window 8%; trend gate fail; accruing: listing share of the 12-month window 8%; usable months so far ['2026-10', '2026-11'] (the first usable month-on-month change needs two consecutive complete, non-survivor months; the first such pair can be 2026-12 and t"
     },
     {
       "step": "evaluate:nowcast",
       "status": "ok",
-      "seconds": 0.3,
+      "seconds": 0.6,
       "detail": "own-trend h1 RMSE 0.568pp (zero 0.714, old peer-fill 0.054); 90% band +/-0.82% (h1), +/-1.36% (h2)"
     },
     {
       "step": "build",
       "status": "ok",
       "seconds": 0,
-      "detail": "run 20261217T114111357957Z"
+      "detail": "run 20261218T111559951305Z"
     },
     {
       "step": "audit",
       "status": "ok",
-      "seconds": 1.4,
+      "seconds": 2.4,
       "detail": "{\"n_months\": 23, \"items_with_official_index\": 64, \"weight_share_with_official_index_pct\": 99.99657, \"rmse\": 0.45421551361096846, \"max_abs_error\": 1.1914087813212149, \"cum_change_replicated_pct\": 8.755"
     },
     {
@@ -367,15 +379,15 @@
       "detail": "logged 1 nowcast(s); 3 month(s) scored against later official data"
     }
   ],
-  "run_id": "20261217T114111357957Z",
+  "run_id": "20261218T111559951305Z",
   "publish": {
     "latest_period": "2026-12",
-    "index": 107.59,
-    "mom_pct": -0.25,
-    "yoy_pct": 5.76,
+    "index": 107.58,
+    "mom_pct": -0.26,
+    "yoy_pct": 5.75,
     "ci_95": [
-      107.08,
-      108.49
+      107.07,
+      108.48
     ],
     "ci_note": null,
     "reference_period": "2026-11",
@@ -385,11 +397,11 @@
     "reference_index": 107.86,
     "reference_yoy_pct": 6.22,
     "nowcast_band_90": [
-      106.71,
-      108.47
+      106.7,
+      108.46
     ],
     "observed_weight_share": 0.69,
-    "run_id": "20261217T114111357957Z",
+    "run_id": "20261218T111559951305Z",
     "weights_source": "APPROX: MoSPI CPI2024 all-India urban group shares x Gujarat-urban division weights implied from official indices (ridge lambda=0.001, hold-out RMSE 0.013 idx pts vs 0.133 for all-India weights); within-group weights recovered node by node from the published official index tree (rpi/hierweights.py, blocked-CV ridge, top-down redistribution of unmapped branches); covers 92.8% of basket | price-updated to 2025-01 with official item indices",
     "demo": false,
     "coverage_split": {
@@ -1699,7 +1711,7 @@
     {
       "commodity": "Maida (wheat)",
       "doca": 43.13,
-      "mirror": 43.12,
+      "mirror": 43.13,
       "verdict": "agree"
     },
     {
@@ -1723,8 +1735,8 @@
     {
       "commodity": "Ragi (whole)",
       "doca": 56.04,
-      "mirror": 55.99,
-      "verdict": "DISAGREE"
+      "mirror": 56.04,
+      "verdict": "agree"
     },
     {
       "commodity": "Gram Dal",
@@ -1735,14 +1747,14 @@
     {
       "commodity": "Tur/Arhar Dal",
       "doca": 137.02,
-      "mirror": 136.87,
-      "verdict": "DISAGREE"
+      "mirror": 137.02,
+      "verdict": "agree"
     },
     {
       "commodity": "Urad Dal",
       "doca": 127.35,
-      "mirror": 127.26,
-      "verdict": "DISAGREE"
+      "mirror": 127.35,
+      "verdict": "agree"
     },
     {
       "commodity": "Moong Dal",
@@ -1789,8 +1801,8 @@
     {
       "commodity": "Sunflower Oil (Packed)",
       "doca": 190.72,
-      "mirror": 190.79,
-      "verdict": "DISAGREE"
+      "mirror": 190.72,
+      "verdict": "agree"
     },
     {
       "commodity": "Palm Oil (Packed)",
@@ -1843,8 +1855,8 @@
     {
       "commodity": "Coriander (whole)",
       "doca": 46.13,
-      "mirror": 46.1,
-      "verdict": "DISAGREE"
+      "mirror": 46.13,
+      "verdict": "agree"
     },
     {
       "commodity": "Cummin Seed (whole)",
@@ -1861,14 +1873,14 @@
     {
       "commodity": "Turmeric (powder)",
       "doca": 17.03,
-      "mirror": 17.02,
+      "mirror": 17.03,
       "verdict": "agree"
     },
     {
       "commodity": "Milk @",
       "doca": 62.58,
-      "mirror": 62.61,
-      "verdict": "DISAGREE"
+      "mirror": 62.58,
+      "verdict": "agree"
     },
     {
       "commodity": "Desi Ghee",
@@ -1885,7 +1897,7 @@
     {
       "commodity": "Eggs",
       "doca": 86.5,
-      "mirror": 86.49,
+      "mirror": 86.5,
       "verdict": "agree"
     },
     {
@@ -1939,7 +1951,7 @@
       "doca_commodity": 3,
       "panel": "rajkot-centre",
       "stale_share": 0.97,
-      "doca_change_pct": 52.7
+      "doca_change_pct": 52.8
     },
     {
       "n_overlap": 152,
@@ -1960,7 +1972,7 @@
       "doca_commodity": 4,
       "panel": "rajkot-centre",
       "stale_share": 0.98,
-      "doca_change_pct": 103.0
+      "doca_change_pct": 103.1
     },
     {
       "n_overlap": 29,
@@ -2481,17 +2493,17 @@
     },
     {
       "month": "2026-12",
-      "n_listings": 12,
-      "n_kept": 11,
-      "median_rent_psf": null,
-      "median_rent_2bhk": null,
-      "n_2bhk": 2,
+      "n_listings": 16,
+      "n_kept": 15,
+      "median_rent_psf": 21.4,
+      "median_rent_2bhk": 14000.0,
+      "n_2bhk": 5,
       "median_rent_3bhk": null,
       "n_3bhk": 3
     }
   ],
   "rent_listings_index": {
-    "n_listings_used": 727,
+    "n_listings_used": 731,
     "usable_months": [
       "2026-10",
       "2026-11"
@@ -2505,9 +2517,9 @@
       "drift": 0.003,
       "verdict": "fail",
       "gate": "trend",
-      "gap_cum_pp": -0.31,
+      "gap_cum_pp": -0.29,
       "tol_cum_pp": 0.54,
-      "gap_12m_pp": -0.59,
+      "gap_12m_pp": -0.57,
       "tol_12m_pp": 0.4
     },
     "verdict": "accruing: listing share of the 12-month window 8%; usable months so far ['2026-10', '2026-11'] (the first usable month-on-month change needs two consecutive complete, non-survivor months; the first such pair can be 2026-12 and the month after)"
@@ -2516,7 +2528,7 @@
     "rajkot_shops": {
       "items": 11,
       "weight_pct": 12.38,
-      "last_quote": "2026-12-17",
+      "last_quote": "2026-12-18",
       "gate": {
         "pass": 0,
         "fail": 0,
@@ -2536,7 +2548,7 @@
     "hathway_broadband": {
       "items": 1,
       "weight_pct": 0.12,
-      "last_quote": "2026-12-16",
+      "last_quote": "2026-12-18",
       "gate": {
         "pass": 0,
         "fail": 0,
@@ -2546,7 +2558,7 @@
     "onemg_medicine": {
       "items": 1,
       "weight_pct": 1.52,
-      "last_quote": "2026-12-17",
+      "last_quote": "2026-12-18",
       "gate": {
         "pass": 0,
         "fail": 0,
