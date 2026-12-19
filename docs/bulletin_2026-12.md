@@ -2,10 +2,10 @@
 
 
 - Reference month 2026-11: index **107.86**, YoY **6.22%**
-- Latest month 2026-12 (nowcast): index **107.58**  (95% CI 107.07-108.48)
-- Nowcast 90% band for 2026-12: **106.7 - 108.46** (split-conformal from a rolling-origin back-test on official data; conservative)
-- Month-on-month: **-0.26%**
-- Year-on-year: **5.75%**
+- Latest month 2026-12 (nowcast): index **107.59**  (95% CI 107.09-108.49)
+- Nowcast 90% band for 2026-12: **106.71 - 108.47** (split-conformal from a rolling-origin back-test on official data; conservative)
+- Month-on-month: **-0.25%**
+- Year-on-year: **5.76%**
 - Weight with a real quote in this vintage, before any imputation: **69.0%** (the rest of this month's basket is filled by the rules below or by an official stand-in - it is NOT the same as the share that is independent of MoSPI)
 
 ## What is independent vs official-linked
@@ -17,22 +17,22 @@
 | item | level |
 |---|---|
 | geks_jevons | 107.71 |
-| jevons_chain | 107.58 |
-| regular_price | 107.58 |
+| jevons_chain | 107.59 |
+| regular_price | 107.59 |
 
 ## Divisions (change since base)
 | item | % change |
 |---|---|
-| Personal care & misc. | 15.93 |
+| Personal care & misc. | 15.89 |
 | Transport | 12.89 |
 | Restaurants & accommodation | 12.82 |
 | Education | 10.75 |
 | Information & communication | 9.09 |
-| Food & non-alcoholic beverages | 6.4 |
+| Food & non-alcoholic beverages | 6.43 |
 | Clothing & footwear | 6.11 |
 | Household goods & services | 6.06 |
 | Housing, water, electricity, fuels | 4.66 |
 | Health | 3.61 |
 | Recreation & culture | 3.0 |
 
-_Weights: APPROX: MoSPI CPI2024 all-India urban group shares x Gujarat-urban division weights implied from official indices (ridge lambda=0.001, hold-out RMSE 0.013 idx pts vs 0.133 for all-India weights); within-group weights recovered node by node from the published official index tree (rpi/hierweights.py, blocked-CV ridge, top-down redistribution of unmapped branches); covers 92.8% of basket | price-updated to 2025-01 with official item indices. Run: 20261218T111559951305Z._
+_Weights: APPROX: MoSPI CPI2024 all-India urban group shares x Gujarat-urban division weights implied from official indices (ridge lambda=0.001, hold-out RMSE 0.013 idx pts vs 0.133 for all-India weights); within-group weights recovered node by node from the published official index tree (rpi/hierweights.py, blocked-CV ridge, top-down redistribution of unmapped branches); covers 92.8% of basket | price-updated to 2025-01 with official item indices. Run: 20261219T104458906101Z._
