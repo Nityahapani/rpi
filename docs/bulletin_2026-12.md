@@ -16,14 +16,14 @@
 ## Robustness variants (latest index level)
 | item | level |
 |---|---|
-| geks_jevons | 107.71 |
+| geks_jevons | 107.7 |
 | jevons_chain | 107.59 |
 | regular_price | 107.59 |
 
 ## Divisions (change since base)
 | item | % change |
 |---|---|
-| Personal care & misc. | 15.89 |
+| Personal care & misc. | 15.86 |
 | Transport | 12.89 |
 | Restaurants & accommodation | 12.82 |
 | Education | 10.75 |
@@ -35,4 +35,4 @@
 | Health | 3.61 |
 | Recreation & culture | 3.0 |
 
-_Weights: APPROX: MoSPI CPI2024 all-India urban group shares x Gujarat-urban division weights implied from official indices (ridge lambda=0.001, hold-out RMSE 0.013 idx pts vs 0.133 for all-India weights); within-group weights recovered node by node from the published official index tree (rpi/hierweights.py, blocked-CV ridge, top-down redistribution of unmapped branches); covers 92.8% of basket | price-updated to 2025-01 with official item indices. Run: 20261219T104458906101Z._
+_Weights: APPROX: MoSPI CPI2024 all-India urban group shares x Gujarat-urban division weights implied from official indices (ridge lambda=0.001, hold-out RMSE 0.013 idx pts vs 0.133 for all-India weights); within-group weights recovered node by node from the published official index tree (rpi/hierweights.py, blocked-CV ridge, top-down redistribution of unmapped branches); covers 92.8% of basket | price-updated to 2025-01 with official item indices. Run: 20261220T105011834108Z._
