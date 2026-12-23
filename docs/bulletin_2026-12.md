@@ -2,9 +2,9 @@
 
 
 - Reference month 2026-11: index **107.86**, YoY **6.22%**
-- Latest month 2026-12 (nowcast): index **107.6**  (95% CI 107.12-108.53)
-- Nowcast 90% band for 2026-12: **106.73 - 108.48** (split-conformal from a rolling-origin back-test on official data; conservative)
-- Month-on-month: **-0.24%**
+- Latest month 2026-12 (nowcast): index **107.61**  (95% CI 107.14-108.55)
+- Nowcast 90% band for 2026-12: **106.73 - 108.49** (split-conformal from a rolling-origin back-test on official data; conservative)
+- Month-on-month: **-0.23%**
 - Year-on-year: **5.78%**
 - Weight with a real quote in this vintage, before any imputation: **69.0%** (the rest of this month's basket is filled by the rules below or by an official stand-in - it is NOT the same as the share that is independent of MoSPI)
 
@@ -17,22 +17,22 @@
 | item | level |
 |---|---|
 | geks_jevons | 107.7 |
-| jevons_chain | 107.6 |
-| regular_price | 107.6 |
+| jevons_chain | 107.61 |
+| regular_price | 107.61 |
 
 ## Divisions (change since base)
 | item | % change |
 |---|---|
-| Personal care & misc. | 15.78 |
+| Personal care & misc. | 15.73 |
 | Transport | 12.89 |
 | Restaurants & accommodation | 12.82 |
 | Education | 10.75 |
 | Information & communication | 9.09 |
-| Food & non-alcoholic beverages | 6.49 |
+| Food & non-alcoholic beverages | 6.52 |
 | Clothing & footwear | 6.11 |
 | Household goods & services | 6.06 |
 | Housing, water, electricity, fuels | 4.66 |
 | Health | 3.61 |
 | Recreation & culture | 3.0 |
 
-_Weights: APPROX: MoSPI CPI2024 all-India urban group shares x Gujarat-urban division weights implied from official indices (ridge lambda=0.001, hold-out RMSE 0.013 idx pts vs 0.133 for all-India weights); within-group weights recovered node by node from the published official index tree (rpi/hierweights.py, blocked-CV ridge, top-down redistribution of unmapped branches); covers 92.8% of basket | price-updated to 2025-01 with official item indices. Run: 20261222T124207400137Z._
+_Weights: APPROX: MoSPI CPI2024 all-India urban group shares x Gujarat-urban division weights implied from official indices (ridge lambda=0.001, hold-out RMSE 0.013 idx pts vs 0.133 for all-India weights); within-group weights recovered node by node from the published official index tree (rpi/hierweights.py, blocked-CV ridge, top-down redistribution of unmapped branches); covers 92.8% of basket | price-updated to 2025-01 with official item indices. Run: 20261223T121626332832Z._
