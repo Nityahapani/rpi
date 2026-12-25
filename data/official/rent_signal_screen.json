@@ -217,7 +217,7 @@
     "gate_type": "A-only monthly screen",
     "yoy_signal_pct": 1.96,
     "yoy_official_pct": 2.68,
-    "cum_signal_pct": 3.99,
+    "cum_signal_pct": 4.0,
     "cum_official_pct": 4.44
    },
    "all-five equal-weight ensemble": {

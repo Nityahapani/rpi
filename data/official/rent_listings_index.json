@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "item_id": "R001",
  "stock_rule": "dlog S = dlog M + mean_12(usable dlog N - dlog M)",
- "n_panel_rows": 784,
- "n_listings_used": 736,
+ "n_panel_rows": 785,
+ "n_listings_used": 737,
  "portals": {
-  "magicbricks": 735,
+  "magicbricks": 736,
   "squareyards": 1
  },
  "months": [
@@ -29,9 +29,9 @@
    "complete": true,
    "qualified": true,
    "usable": false,
-   "index": 108.15,
-   "lo90": 96.12,
-   "hi90": 117.15
+   "index": 108.25,
+   "lo90": 94.6,
+   "hi90": 121.59
   },
   {
    "month": "2026-09",
@@ -41,9 +41,9 @@
    "complete": true,
    "qualified": true,
    "usable": false,
-   "index": 106.43,
-   "lo90": 94.46,
-   "hi90": 115.69
+   "index": 107.52,
+   "lo90": 92.88,
+   "hi90": 118.75
   },
   {
    "month": "2026-10",
@@ -53,9 +53,9 @@
    "complete": true,
    "qualified": true,
    "usable": true,
-   "index": 103.18,
-   "lo90": 92.18,
-   "hi90": 110.61
+   "index": 102.97,
+   "lo90": 90.56,
+   "hi90": 112.89
   },
   {
    "month": "2026-11",
@@ -65,21 +65,21 @@
    "complete": true,
    "qualified": true,
    "usable": true,
-   "index": 105.24,
-   "lo90": 92.39,
-   "hi90": 115.08
+   "index": 105.45,
+   "lo90": 91.39,
+   "hi90": 118.18
   },
   {
    "month": "2026-12",
-   "n": 21,
-   "fresh_share": 0.952,
+   "n": 22,
+   "fresh_share": 0.955,
    "survivor": false,
    "complete": false,
    "qualified": false,
    "usable": false,
-   "index": 110.36,
-   "lo90": 89.68,
-   "hi90": 131.31
+   "index": 113.17,
+   "lo90": 93.44,
+   "hi90": 133.91
   }
  ],
  "qualified_consecutive": 5,
@@ -89,20 +89,20 @@
   "2026-11"
  ],
  "hedonic_coefficients": {
-  "const": 9.438,
-  "lsqft_c": 0.452,
-  "sqft_missing": -0.041,
-  "furnished_page": 0.157,
-  "bhk:0": -0.499,
-  "bhk:1": -0.253,
-  "bhk:3": 0.336,
-  "bhk:4": 0.745,
-  "type:house": -0.234,
-  "type:villa": -0.32,
-  "type:builder_floor": -0.101,
-  "type:studio": -0.393,
-  "type:room": -0.12,
-  "portal:squareyards": -0.348
+  "const": 9.446,
+  "lsqft_c": 0.451,
+  "sqft_missing": -0.044,
+  "furnished_page": 0.153,
+  "bhk:0": -0.494,
+  "bhk:1": -0.243,
+  "bhk:3": 0.331,
+  "bhk:4": 0.744,
+  "type:house": -0.232,
+  "type:villa": -0.327,
+  "type:builder_floor": -0.105,
+  "type:studio": -0.387,
+  "type:room": -0.105,
+  "portal:squareyards": -0.38
  },
  "asking_rent_revisions": {
   "listings_revised": 6,
@@ -265,15 +265,15 @@
   },
   {
    "month": "2026-11",
-   "level": 104.446305,
-   "dlog": 0.00287,
+   "level": 104.481394,
+   "dlog": 0.003205,
    "listing_share": 0.083333,
    "from_listings_only": false
   },
   {
    "month": "2026-12",
-   "level": 104.746453,
-   "dlog": 0.00287,
+   "level": 104.816846,
+   "dlog": 0.003205,
    "listing_share": 0.083333,
    "from_listings_only": false
   }
@@ -285,9 +285,9 @@
   "drift": 0.003,
   "verdict": "fail",
   "gate": "trend",
-  "gap_cum_pp": -0.29,
+  "gap_cum_pp": -0.25,
   "tol_cum_pp": 0.54,
-  "gap_12m_pp": -0.57,
+  "gap_12m_pp": -0.53,
   "tol_12m_pp": 0.4
  },
  "verdict": "accruing: listing share of the 12-month window 8%; usable months so far ['2026-10', '2026-11'] (the first usable month-on-month change needs two consecutive complete, non-survivor months; the first such pair can be 2026-12 and the month after)",
