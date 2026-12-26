@@ -23,7 +23,7 @@
 ## Divisions (change since base)
 | item | % change |
 |---|---|
-| Personal care & misc. | 15.67 |
+| Personal care & misc. | 15.66 |
 | Transport | 12.89 |
 | Restaurants & accommodation | 12.82 |
 | Education | 10.75 |
@@ -35,4 +35,4 @@
 | Health | 3.61 |
 | Recreation & culture | 3.0 |
 
-_Weights: APPROX: MoSPI CPI2024 all-India urban group shares x Gujarat-urban division weights implied from official indices (ridge lambda=0.001, hold-out RMSE 0.013 idx pts vs 0.133 for all-India weights); within-group weights recovered node by node from the published official index tree (rpi/hierweights.py, blocked-CV ridge, top-down redistribution of unmapped branches); covers 92.8% of basket | price-updated to 2025-01 with official item indices. Run: 20261225T121159784168Z._
+_Weights: APPROX: MoSPI CPI2024 all-India urban group shares x Gujarat-urban division weights implied from official indices (ridge lambda=0.001, hold-out RMSE 0.013 idx pts vs 0.133 for all-India weights); within-group weights recovered node by node from the published official index tree (rpi/hierweights.py, blocked-CV ridge, top-down redistribution of unmapped branches); covers 92.8% of basket | price-updated to 2025-01 with official item indices. Run: 20261226T114340798133Z._
