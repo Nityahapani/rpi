@@ -1,0 +1,49 @@
+# Nightly DB maintenance, deliberately separate from daily.yml (the primary refresh runner is untouched):
+# after the day's refresh has committed, trim superseded index-build detail out of data/rpi.sqlite and
+# commit the slimmer DB back, so the file stays ~23 MiB instead of growing ~0.7 MB/day into GitHub's
+# 100 MB push limit (GH001, hit 2026-12-27). See scripts/prune_db.py and rpi/db.py::prune_index_history.
+# Commits are authored as the repo owner.
+name: rpi-prune
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "37 15 * * *"        # 21:07 IST nightly (IST = UTC+5:30, no DST); odd minute avoids :00/:30 congestion
+permissions:
+  contents: write
+concurrency:
+  group: rpi-prune
+  cancel-in-progress: false
+jobs:
+  prune:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Prune superseded index builds from data/rpi.sqlite
+        run: python3 scripts/prune_db.py
+      - name: Commit pruned DB if it changed
+        run: |
+          git config user.name "Nityahapani"
+          git config user.email "118457303+Nityahapani@users.noreply.github.com"
+          git add data/rpi.sqlite
+          if git diff --cached --quiet; then
+            echo "Nothing to prune - data/rpi.sqlite unchanged."
+            exit 0
+          fi
+          git commit -m "chore: prune superseded index builds from data/rpi.sqlite"
+          if git push origin "HEAD:${GITHUB_REF_NAME}"; then
+            exit 0
+          fi
+          echo "Push rejected - ${GITHUB_REF_NAME} moved during this run. Redoing the prune from fresh ${GITHUB_REF_NAME}..."
+          git fetch origin
+          git reset --hard "origin/${GITHUB_REF_NAME}"
+          python3 scripts/prune_db.py
+          git add data/rpi.sqlite
+          if git diff --cached --quiet; then
+            echo "Fresh ${GITHUB_REF_NAME} is already pruned - nothing to push."
+            exit 0
+          fi
+          git commit -m "chore: prune superseded index builds from data/rpi.sqlite"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

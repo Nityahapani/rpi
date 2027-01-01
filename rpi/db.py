@@ -45,3 +45,57 @@ def connect(path: str | Path) -> sqlite3.Connection:
     conn.row_factory = sqlite3.Row
     conn.executescript(SCHEMA)
     return conn
+
+
+# Index builds are stored in full (every variant/level) in index_results, so the committed
+# warehouse grew by ~0.7 MB/day - one whole build per daily refresh - until data/rpi.sqlite
+# crossed GitHub's 100 MB per-file push limit (2026-12-27: "File data/rpi.sqlite is 100.23 MB;
+# this exceeds GitHub's file size limit"). The last KEEP_FULL_INDEX_RUNS builds are kept in
+# full; older builds keep only their level='total' rows (see prune_index_history).
+KEEP_FULL_INDEX_RUNS = 12
+
+
+def prune_index_history(conn: sqlite3.Connection, keep_runs: int = KEEP_FULL_INDEX_RUNS) -> int:
+    """Drop superseded index-build detail so the committed DB stays well under 100 MB.
+
+    index_results/index_diagnostics are derived output: the engine re-runs from
+    observations/weights every refresh, and every reader except the revision analysis
+    (rpi/nowcast_eval.revisions, total level only) reads just the latest build
+    (publish.load_run, econ.items). So for all but the most recent `keep_runs` builds:
+
+    * delete index_results rows with level != 'total' (the bulk: item/division detail),
+    * delete all index_diagnostics rows,
+    * keep the index_runs row and the level='total' rows, so revisions() still sees the
+      full vintage history of the published series.
+
+    The warehouse itself (observations, products, ...) is untouched, nothing here needs a
+    history rewrite (older DB blobs in git history remain recoverable), and the trailing
+    VACUUM reclaims the freed pages - without it the file size would not shrink.
+    Idempotent: a second call with the same keep_runs deletes nothing.
+
+    Returns the number of builds whose detail was pruned by this call (0 if there was
+    nothing left to prune, e.g. on a second call or a DB already within keep_runs).
+    """
+    if keep_runs < 1:
+        raise ValueError("keep_runs must be >= 1 (the latest build must always be kept in full)")
+    runs = [r[0] for r in conn.execute(
+        "SELECT run_id FROM index_runs ORDER BY built_at DESC, run_id DESC")]
+    if len(runs) <= keep_runs:
+        return 0
+    keep = runs[:keep_runs]
+    placeholders = ", ".join("?" * len(keep))
+    # Builds beyond keep_runs stay in index_runs (for their total-level history), so count
+    # only those still holding detail rows: an already-pruned DB must be a true no-op
+    # (in particular, no VACUUM rewrite when the workflow calls this a second time).
+    pending = conn.execute(
+        f"SELECT COUNT(*) FROM ("
+        f"SELECT run_id FROM index_results WHERE level != 'total' AND run_id NOT IN ({placeholders}) "
+        f"UNION SELECT run_id FROM index_diagnostics WHERE run_id NOT IN ({placeholders}))",
+        (*keep, *keep)).fetchone()[0]
+    if not pending:
+        return 0
+    conn.execute(f"DELETE FROM index_results WHERE level != 'total' AND run_id NOT IN ({placeholders})", keep)
+    conn.execute(f"DELETE FROM index_diagnostics WHERE run_id NOT IN ({placeholders})", keep)
+    conn.commit()
+    conn.execute("VACUUM")
+    return pending
