@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-26",
+ "generated": "2027-01-01",
  "item_id": "R001",
  "stock_rule": "dlog S = dlog M + mean_12(usable dlog N - dlog M)",
- "n_panel_rows": 787,
- "n_listings_used": 739,
+ "n_panel_rows": 788,
+ "n_listings_used": 740,
  "portals": {
-  "magicbricks": 738,
+  "magicbricks": 739,
   "squareyards": 1
  },
  "months": [
@@ -29,9 +29,9 @@
    "complete": true,
    "qualified": true,
    "usable": false,
-   "index": 108.08,
-   "lo90": 95.23,
-   "hi90": 119.91
+   "index": 108.52,
+   "lo90": 96.44,
+   "hi90": 119.58
   },
   {
    "month": "2026-09",
@@ -41,9 +41,9 @@
    "complete": true,
    "qualified": true,
    "usable": false,
-   "index": 107.49,
-   "lo90": 95.61,
-   "hi90": 117.43
+   "index": 107.68,
+   "lo90": 96.7,
+   "hi90": 119.43
   },
   {
    "month": "2026-10",
@@ -53,9 +53,9 @@
    "complete": true,
    "qualified": true,
    "usable": true,
-   "index": 102.83,
-   "lo90": 90.82,
-   "hi90": 111.78
+   "index": 103.12,
+   "lo90": 92.36,
+   "hi90": 113.47
   },
   {
    "month": "2026-11",
@@ -65,44 +65,45 @@
    "complete": true,
    "qualified": true,
    "usable": true,
-   "index": 105.35,
-   "lo90": 89.79,
-   "hi90": 117.54
+   "index": 105.49,
+   "lo90": 90.46,
+   "hi90": 118.48
   },
   {
    "month": "2026-12",
-   "n": 24,
-   "fresh_share": 0.875,
+   "n": 25,
+   "fresh_share": 0.88,
    "survivor": false,
-   "complete": false,
-   "qualified": false,
-   "usable": false,
-   "index": 113.86,
-   "lo90": 94.63,
-   "hi90": 135.82
+   "complete": true,
+   "qualified": true,
+   "usable": true,
+   "index": 111.81,
+   "lo90": 93.08,
+   "hi90": 134.48
   }
  ],
- "qualified_consecutive": 5,
- "usable_consecutive": 2,
+ "qualified_consecutive": 6,
+ "usable_consecutive": 3,
  "usable_months": [
   "2026-10",
-  "2026-11"
+  "2026-11",
+  "2026-12"
  ],
  "hedonic_coefficients": {
-  "const": 9.446,
-  "lsqft_c": 0.45,
-  "sqft_missing": -0.044,
-  "furnished_page": 0.154,
-  "bhk:0": -0.494,
-  "bhk:1": -0.243,
-  "bhk:3": 0.332,
-  "bhk:4": 0.746,
-  "type:house": -0.231,
-  "type:villa": -0.329,
-  "type:builder_floor": -0.104,
-  "type:studio": -0.386,
-  "type:room": -0.103,
-  "portal:squareyards": -0.381
+  "const": 9.445,
+  "lsqft_c": 0.444,
+  "sqft_missing": -0.045,
+  "furnished_page": 0.153,
+  "bhk:0": -0.497,
+  "bhk:1": -0.251,
+  "bhk:3": 0.335,
+  "bhk:4": 0.75,
+  "type:house": -0.229,
+  "type:villa": -0.331,
+  "type:builder_floor": -0.166,
+  "type:studio": -0.384,
+  "type:room": -0.101,
+  "portal:squareyards": -0.378
  },
  "asking_rent_revisions": {
   "listings_revised": 6,
@@ -265,31 +266,31 @@
   },
   {
    "month": "2026-11",
-   "level": 104.48498,
-   "dlog": 0.00324,
+   "level": 104.472023,
+   "dlog": 0.003116,
    "listing_share": 0.083333,
    "from_listings_only": false
   },
   {
    "month": "2026-12",
-   "level": 104.82404,
-   "dlog": 0.00324,
-   "listing_share": 0.083333,
+   "level": 105.295715,
+   "dlog": 0.007853,
+   "listing_share": 0.166667,
    "from_listings_only": false
   }
  ],
- "listing_share_latest": 0.083,
+ "listing_share_latest": 0.167,
  "gate_vs_official": {
   "n_overlap": 23,
   "corr": null,
   "drift": 0.003,
   "verdict": "fail",
   "gate": "trend",
-  "gap_cum_pp": -0.25,
+  "gap_cum_pp": -0.26,
   "tol_cum_pp": 0.54,
-  "gap_12m_pp": -0.53,
+  "gap_12m_pp": -0.54,
   "tol_12m_pp": 0.4
  },
- "verdict": "accruing: listing share of the 12-month window 8%; usable months so far ['2026-10', '2026-11'] (the first usable month-on-month change needs two consecutive complete, non-survivor months; the first such pair can be 2026-12 and the month after)",
+ "verdict": "accruing: listing share of the 12-month window 17%; usable months so far ['2026-10', '2026-11', '2026-12'] (the first usable month-on-month change needs two consecutive complete, non-survivor months; the first such pair can be 2027-01 and the month after)",
  "note": "SHADOW: R001 stays on rent_signal (modelled) until the verdict says 'ready' and the switch is recorded in data/source_plan.csv"
 }

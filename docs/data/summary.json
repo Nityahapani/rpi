@@ -1,25 +1,26 @@
 {
-  "latest_period": "2026-12",
-  "index": 107.61,
-  "mom_pct": -0.23,
-  "yoy_pct": 5.78,
+  "latest_period": "2027-01",
+  "index": 107.58,
+  "mom_pct": 0.03,
+  "yoy_pct": 5.43,
   "ci_95": [
-    107.14,
-    108.55
+    107.12,
+    108.58
   ],
   "ci_note": null,
   "reference_period": "2026-11",
   "nowcast_periods": [
-    "2026-12"
+    "2026-12",
+    "2027-01"
   ],
   "reference_index": 107.86,
   "reference_yoy_pct": 6.22,
   "nowcast_band_90": [
-    106.73,
-    108.49
+    106.13,
+    109.05
   ],
-  "observed_weight_share": 0.69,
-  "run_id": "20261226T114340798133Z",
+  "observed_weight_share": 0.308,
+  "run_id": "20270101T133955355398Z",
   "weights_source": "APPROX: MoSPI CPI2024 all-India urban group shares x Gujarat-urban division weights implied from official indices (ridge lambda=0.001, hold-out RMSE 0.013 idx pts vs 0.133 for all-India weights); within-group weights recovered node by node from the published official index tree (rpi/hierweights.py, blocked-CV ridge, top-down redistribution of unmapped branches); covers 92.8% of basket | price-updated to 2025-01 with official item indices",
   "demo": false,
   "coverage_split": {
@@ -35,9 +36,9 @@
       "proxy (wholesale mandi / NECC / DoCA national / DMart Ahmedabad shelf / regulated ceiling; see proxy_validation)": 20.8
     },
     "ref_period": "2026-11",
-    "latest_period": "2026-12",
+    "latest_period": "2027-01",
     "observed_weight_pct_ref": 83.6,
     "independent_weight_pct_ref": 72.9,
-    "independent_weight_pct_latest": 69.2
+    "independent_weight_pct_latest": 46.6
   }
 }
