@@ -4,7 +4,7 @@
 - Reference month 2026-11: index **107.86**, YoY **6.22%**
 - Latest month 2027-01 (nowcast): index **107.58**  (95% CI 107.12-108.58)
 - Nowcast 90% band for 2027-01: **106.13 - 109.05** (split-conformal from a rolling-origin back-test on official data; conservative)
-- Month-on-month: **0.03%**
+- Month-on-month: **0.04%**
 - Year-on-year: **5.43%**
 - Weight with a real quote in this vintage, before any imputation: **30.8%** (the rest of this month's basket is filled by the rules below or by an official stand-in - it is NOT the same as the share that is independent of MoSPI)
 
@@ -30,9 +30,9 @@
 | Information & communication | 9.11 |
 | Clothing & footwear | 6.42 |
 | Household goods & services | 6.39 |
-| Food & non-alcoholic beverages | 5.61 |
+| Food & non-alcoholic beverages | 5.62 |
 | Housing, water, electricity, fuels | 5.25 |
 | Health | 3.96 |
 | Recreation & culture | 3.37 |
 
-_Weights: APPROX: MoSPI CPI2024 all-India urban group shares x Gujarat-urban division weights implied from official indices (ridge lambda=0.001, hold-out RMSE 0.013 idx pts vs 0.133 for all-India weights); within-group weights recovered node by node from the published official index tree (rpi/hierweights.py, blocked-CV ridge, top-down redistribution of unmapped branches); covers 92.8% of basket | price-updated to 2025-01 with official item indices. Run: 20270101T133955355398Z._
+_Weights: APPROX: MoSPI CPI2024 all-India urban group shares x Gujarat-urban division weights implied from official indices (ridge lambda=0.001, hold-out RMSE 0.013 idx pts vs 0.133 for all-India weights); within-group weights recovered node by node from the published official index tree (rpi/hierweights.py, blocked-CV ridge, top-down redistribution of unmapped branches); covers 92.8% of basket | price-updated to 2025-01 with official item indices. Run: 20270102T121051438049Z._
